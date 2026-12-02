@@ -1,0 +1,811 @@
+{
+  "390": {
+    "height": 844,
+    "stage": {
+      "start": 1452,
+      "pinned": false,
+      "contentWidth": 390
+    },
+    "frames": {
+      "opening": {
+        "box": {
+          "width": "323.688px",
+          "height": "291.422px",
+          "aspect": "1425 / 1283",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 36.96539306640625,
+          "y": 33.527191162109375,
+          "width": 323.8817138671875,
+          "height": 291.5967102050781,
+          "top": 33.527191162109375,
+          "right": 360.84710693359375,
+          "bottom": 325.1239013671875,
+          "left": 36.96539306640625
+        },
+        "mask": {
+          "width": "323.688px",
+          "height": "742.719px",
+          "radius": "50% 50% 0px 0px / 45% 45% 0px 0px"
+        },
+        "scroll": 0,
+        "empty": true
+      },
+      "approachWide": {
+        "box": {
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1069",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -122.76532745361328,
+          "width": 390,
+          "height": 459.125,
+          "top": -122.76532745361328,
+          "right": 390,
+          "bottom": 336.3596725463867,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 896,
+        "empty": true
+      },
+      "approachDetail": {
+        "box": {
+          "width": "210.594px",
+          "height": "105.297px",
+          "aspect": "562 / 281",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 148.0848388671875,
+          "y": 75.25190734863281,
+          "width": 210.861572265625,
+          "height": 105.83351135253906,
+          "top": 75.25190734863281,
+          "right": 358.9464111328125,
+          "bottom": 181.08541870117188,
+          "left": 148.0848388671875
+        },
+        "mask": null,
+        "scroll": 896,
+        "empty": true
+      },
+      "verandah": {
+        "box": {
+          "width": "281.75px",
+          "height": "430.203px",
+          "aspect": "799 / 1220",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 77.0625,
+          "y": 272.09375,
+          "width": 281.75,
+          "height": 430.203125,
+          "top": 272.09375,
+          "right": 358.8125,
+          "bottom": 702.296875,
+          "left": 77.0625
+        },
+        "mask": {
+          "width": "281.75px",
+          "height": "430.203px",
+          "radius": "0px"
+        },
+        "scroll": 2093,
+        "empty": true
+      },
+      "locationWide": {
+        "box": {
+          "width": "390px",
+          "height": "675.188px",
+          "aspect": "1425 / 1247",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -72.34455871582031,
+          "width": 390,
+          "height": 675.1875,
+          "top": -72.34455871582031,
+          "right": 390,
+          "bottom": 602.8429412841797,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 3728,
+        "empty": true
+      },
+      "cloudFar": {
+        "box": {
+          "width": "179.391px",
+          "height": "111.344px",
+          "aspect": "696 / 432",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -46.325439453125,
+          "y": -72.31681060791016,
+          "width": 179.390625,
+          "height": 111.34375,
+          "top": -72.31681060791016,
+          "right": 133.065185546875,
+          "bottom": 39.026939392089844,
+          "left": -46.325439453125
+        },
+        "mask": null,
+        "scroll": 3728,
+        "empty": true
+      },
+      "cloudMiddle": {
+        "box": {
+          "width": "210.594px",
+          "height": "109.734px",
+          "aspect": "829 / 432",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -53.002567291259766,
+          "y": -6.985599517822266,
+          "width": 210.59375,
+          "height": 109.734375,
+          "top": -6.985599517822266,
+          "right": 157.59118270874023,
+          "bottom": 102.74877548217773,
+          "left": -53.002567291259766
+        },
+        "mask": null,
+        "scroll": 3728,
+        "empty": true
+      },
+      "cloudNear": {
+        "box": {
+          "width": "245.688px",
+          "height": "137.328px",
+          "aspect": "966 / 540",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -57.16710662841797,
+          "y": 76.21064758300781,
+          "width": 245.6875,
+          "height": 137.32810974121094,
+          "top": 76.21064758300781,
+          "right": 188.52039337158203,
+          "bottom": 213.53875732421875,
+          "left": -57.16710662841797
+        },
+        "mask": null,
+        "scroll": 3728,
+        "empty": true
+      },
+      "groundRoom": {
+        "box": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 90.171875,
+          "y": 163.421875,
+          "width": 268.640625,
+          "height": 358.328125,
+          "top": 163.421875,
+          "right": 358.8125,
+          "bottom": 521.75,
+          "left": 90.171875
+        },
+        "mask": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "radius": "0px"
+        },
+        "scroll": 4564,
+        "empty": true
+      },
+      "firstRoom": {
+        "box": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 90.171875,
+          "y": 163.421875,
+          "width": 268.640625,
+          "height": 358.328125,
+          "top": 163.421875,
+          "right": 358.8125,
+          "bottom": 521.75,
+          "left": 90.171875
+        },
+        "mask": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "radius": "0px"
+        },
+        "scroll": 4564,
+        "empty": true
+      },
+      "residence": {
+        "box": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 90.171875,
+          "y": 163.421875,
+          "width": 268.640625,
+          "height": 358.328125,
+          "top": 163.421875,
+          "right": 358.8125,
+          "bottom": 521.75,
+          "left": 90.171875
+        },
+        "mask": {
+          "width": "268.641px",
+          "height": "358.328px",
+          "radius": "0px"
+        },
+        "scroll": 4564,
+        "empty": true
+      },
+      "gathering": {
+        "box": {
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1260",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -62.468875885009766,
+          "width": 390,
+          "height": 459.125,
+          "top": -62.468875885009766,
+          "right": 390,
+          "bottom": 396.65612411499023,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 5463,
+        "empty": true
+      },
+      "library": {
+        "box": {
+          "width": "200.281px",
+          "height": "150.141px",
+          "aspect": "855 / 641",
+          "radius": "0px",
+          "clipPath": "inset(0.6961% 0.2677% 0.9638%)"
+        },
+        "bounds": {
+          "x": 157.6214599609375,
+          "y": 234.57037353515625,
+          "width": 202.100830078125,
+          "height": 152.57659912109375,
+          "top": 234.57037353515625,
+          "right": 359.7222900390625,
+          "bottom": 387.14697265625,
+          "left": 157.6214599609375
+        },
+        "mask": null,
+        "scroll": 6110,
+        "empty": true
+      },
+      "garden": {
+        "box": {
+          "width": "107.844px",
+          "height": "143.641px",
+          "aspect": "488 / 650",
+          "radius": "0px",
+          "clipPath": "inset(0.1312% 0.0504% 0.1816%)"
+        },
+        "bounds": {
+          "x": 30.445209503173828,
+          "y": 236.4502410888672,
+          "width": 109.32832336425781,
+          "height": 144.75184631347656,
+          "top": 236.4502410888672,
+          "right": 139.77353286743164,
+          "bottom": 381.20208740234375,
+          "left": 30.445209503173828
+        },
+        "mask": null,
+        "scroll": 6151,
+        "empty": true
+      },
+      "interiors": {
+        "box": {
+          "width": "347.281px",
+          "height": "217.062px",
+          "aspect": "1667 / 1042",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 31.1875,
+          "y": 163.46685791015625,
+          "width": 347.28125,
+          "height": 217.0625,
+          "top": 163.46685791015625,
+          "right": 378.46875,
+          "bottom": 380.52935791015625,
+          "left": 31.1875
+        },
+        "mask": null,
+        "scroll": 6612,
+        "empty": true
+      },
+      "architecture": {
+        "box": {
+          "width": "294.859px",
+          "height": "322.984px",
+          "aspect": "1069 / 1171",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 63.953125,
+          "y": -3.5327301025390625,
+          "width": 294.859375,
+          "height": 322.984375,
+          "top": -3.5327301025390625,
+          "right": 358.8125,
+          "bottom": 319.45164489746094,
+          "left": 63.953125
+        },
+        "mask": null,
+        "scroll": 7137,
+        "empty": true
+      },
+      "invitation": {
+        "box": {
+          "width": "390px",
+          "height": "598.266px",
+          "aspect": "1425 / 2186",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -330.904296875,
+          "width": 390,
+          "height": 598.265625,
+          "top": -330.904296875,
+          "right": 390,
+          "bottom": 267.361328125,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 8111,
+        "empty": true
+      }
+    }
+  },
+  "1440": {
+    "height": 900,
+    "stage": {
+      "start": 1998,
+      "pinned": true,
+      "contentWidth": 1425
+    },
+    "frames": {
+      "opening": {
+        "box": {
+          "width": "1057.34px",
+          "height": "951.969px",
+          "aspect": "1425 / 1283",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 260.41119384765625,
+          "y": 35.697601318359375,
+          "width": 1058.083984375,
+          "height": 952.6351318359375,
+          "top": 35.697601318359375,
+          "right": 1318.4951782226562,
+          "bottom": 988.3327331542969,
+          "left": 260.41119384765625
+        },
+        "mask": {
+          "width": "1057.34px",
+          "height": "864px",
+          "radius": "50% 50% 0px 0px / 45% 45% 0px 0px"
+        },
+        "scroll": 0,
+        "empty": true
+      },
+      "approachWide": {
+        "box": {
+          "width": "1425px",
+          "height": "1069px",
+          "aspect": "1425 / 1069",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -257.1668701171875,
+          "width": 1425,
+          "height": 1069,
+          "top": -257.1668701171875,
+          "right": 1425,
+          "bottom": 811.8331298828125,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 1155,
+        "empty": true
+      },
+      "approachDetail": {
+        "box": {
+          "width": "555.75px",
+          "height": "277.875px",
+          "aspect": "562 / 281",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 753.1026611328125,
+          "y": 27.975738525390625,
+          "width": 557.669677734375,
+          "height": 281.7345275878906,
+          "top": 27.975738525390625,
+          "right": 1310.7723388671875,
+          "bottom": 309.71026611328125,
+          "left": 753.1026611328125
+        },
+        "mask": null,
+        "scroll": 1155,
+        "empty": true
+      },
+      "verandah": {
+        "box": {
+          "width": "799px",
+          "height": "1220px",
+          "aspect": "799 / 1220",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 459.54248046875,
+          "y": 74.13005828857422,
+          "width": 799,
+          "height": 1220,
+          "top": 74.13005828857422,
+          "right": 1258.54248046875,
+          "bottom": 1294.1300582885742,
+          "left": 459.54248046875
+        },
+        "mask": {
+          "width": "799px",
+          "height": "1220px",
+          "radius": "0px"
+        },
+        "scroll": 3538,
+        "empty": true
+      },
+      "locationWide": {
+        "box": {
+          "width": "1425px",
+          "height": "1247px",
+          "aspect": "1425 / 1247",
+          "radius": "0px",
+          "clipPath": "inset(1.3673% 0.5259% 1.8932%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -26.879535675048828,
+          "width": 1425,
+          "height": 1247,
+          "top": -26.879535675048828,
+          "right": 1425,
+          "bottom": 1220.1204643249512,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 5926,
+        "empty": true
+      },
+      "cloudFar": {
+        "box": {
+          "width": "655.5px",
+          "height": "406.859px",
+          "aspect": "696 / 432",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -187.89231872558594,
+          "y": -33.35995101928711,
+          "width": 655.5,
+          "height": 406.859375,
+          "top": -33.35995101928711,
+          "right": 467.60768127441406,
+          "bottom": 373.4994239807129,
+          "left": -187.89231872558594
+        },
+        "mask": null,
+        "scroll": 5926,
+        "empty": true
+      },
+      "cloudMiddle": {
+        "box": {
+          "width": "769.5px",
+          "height": "400.984px",
+          "aspect": "829 / 432",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -233.6865997314453,
+          "y": 71.46327209472656,
+          "width": 769.5,
+          "height": 400.984375,
+          "top": 71.46327209472656,
+          "right": 535.8134002685547,
+          "bottom": 472.44764709472656,
+          "left": -233.6865997314453
+        },
+        "mask": null,
+        "scroll": 5926,
+        "empty": true
+      },
+      "cloudNear": {
+        "box": {
+          "width": "897.75px",
+          "height": "501.844px",
+          "aspect": "966 / 540",
+          "radius": "50%",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": -281.0032043457031,
+          "y": 208.77842712402344,
+          "width": 897.75,
+          "height": 501.84375,
+          "top": 208.77842712402344,
+          "right": 616.7467956542969,
+          "bottom": 710.6221771240234,
+          "left": -281.0032043457031
+        },
+        "mask": null,
+        "scroll": 5926,
+        "empty": true
+      },
+      "groundRoom": {
+        "box": {
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 363.109375,
+          "y": 208.546875,
+          "width": 587,
+          "height": 783,
+          "top": 208.546875,
+          "right": 950.109375,
+          "bottom": 991.546875,
+          "left": 363.109375
+        },
+        "mask": {
+          "width": "587px",
+          "height": "783px",
+          "radius": "0px"
+        },
+        "scroll": 7026,
+        "empty": true
+      },
+      "firstRoom": {
+        "box": {
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 363.109375,
+          "y": 208.546875,
+          "width": 587,
+          "height": 783,
+          "top": 208.546875,
+          "right": 950.109375,
+          "bottom": 991.546875,
+          "left": 363.109375
+        },
+        "mask": {
+          "width": "587px",
+          "height": "783px",
+          "radius": "0px"
+        },
+        "scroll": 7026,
+        "empty": true
+      },
+      "residence": {
+        "box": {
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "radius": "0px",
+          "clipPath": "none"
+        },
+        "bounds": {
+          "x": 363.109375,
+          "y": 208.546875,
+          "width": 587,
+          "height": 783,
+          "top": 208.546875,
+          "right": 950.109375,
+          "bottom": 991.546875,
+          "left": 363.109375
+        },
+        "mask": {
+          "width": "587px",
+          "height": "783px",
+          "radius": "0px"
+        },
+        "scroll": 7026,
+        "empty": true
+      },
+      "gathering": {
+        "box": {
+          "width": "1425px",
+          "height": "1260px",
+          "aspect": "1425 / 1260",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -146.68289184570312,
+          "width": 1425,
+          "height": 1260,
+          "top": -146.68289184570312,
+          "right": 1425,
+          "bottom": 1113.3171081542969,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 8291,
+        "empty": true
+      },
+      "library": {
+        "box": {
+          "width": "729.719px",
+          "height": "547.062px",
+          "aspect": "855 / 641",
+          "radius": "0px",
+          "clipPath": "inset(5.16% 1.9846% 7.1446%)"
+        },
+        "bounds": {
+          "x": 572.8997802734375,
+          "y": 245.7406005859375,
+          "width": 744.106689453125,
+          "height": 566.4073486328125,
+          "top": 245.7406005859375,
+          "right": 1317.0064697265625,
+          "bottom": 812.14794921875,
+          "left": 572.8997802734375
+        },
+        "mask": null,
+        "scroll": 9139,
+        "empty": true
+      },
+      "garden": {
+        "box": {
+          "width": "392.906px",
+          "height": "523.328px",
+          "aspect": "488 / 650",
+          "radius": "0px",
+          "clipPath": "inset(3.8947% 1.498% 5.3926%)"
+        },
+        "bounds": {
+          "x": 109.31057739257812,
+          "y": 250.14120483398438,
+          "width": 404.6601257324219,
+          "height": 532.0941162109375,
+          "top": 250.14120483398438,
+          "right": 513.970703125,
+          "bottom": 782.2353210449219,
+          "left": 109.31057739257812
+        },
+        "mask": null,
+        "scroll": 9292,
+        "empty": true
+      },
+      "interiors": {
+        "box": {
+          "width": "1266.3px",
+          "height": "791.516px",
+          "aspect": "1667 / 1042",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 115.1875,
+          "y": 159.089111328125,
+          "width": 1266.296875,
+          "height": 791.515625,
+          "top": 159.089111328125,
+          "right": 1381.484375,
+          "bottom": 950.604736328125,
+          "left": 115.1875
+        },
+        "mask": null,
+        "scroll": 10143,
+        "empty": true
+      },
+      "architecture": {
+        "box": {
+          "width": "1067.98px",
+          "height": "1169.88px",
+          "aspect": "1069 / 1171",
+          "radius": "0px",
+          "clipPath": "inset(4.1267% 1.5872% 5.7139%)"
+        },
+        "bounds": {
+          "x": 241.828125,
+          "y": 226.62298583984375,
+          "width": 1067.984375,
+          "height": 1169.875,
+          "top": 226.62298583984375,
+          "right": 1309.8125,
+          "bottom": 1396.4979858398438,
+          "left": 241.828125
+        },
+        "mask": null,
+        "scroll": 11157,
+        "empty": true
+      },
+      "invitation": {
+        "box": {
+          "width": "1425px",
+          "height": "2186px",
+          "aspect": "1425 / 2186",
+          "radius": "0px",
+          "clipPath": "inset(0%)"
+        },
+        "bounds": {
+          "x": 0,
+          "y": -401.7904968261719,
+          "width": 1425,
+          "height": 2186,
+          "top": -401.7904968261719,
+          "right": 1425,
+          "bottom": 1784.2095031738281,
+          "left": 0
+        },
+        "mask": null,
+        "scroll": 12978,
+        "empty": true
+      }
+    }
+  },
+  "browser": "Chrome/158.0.8127.37"
+}

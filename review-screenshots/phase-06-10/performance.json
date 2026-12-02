@@ -1,0 +1,105 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "measurements": [
+    {
+      "route": "/",
+      "width": 1024,
+      "height": 768,
+      "startup": {
+        "loadMs": 529,
+        "lcpMs": 500,
+        "cls": 0,
+        "scriptKiB": 246,
+        "imageKiB": 434,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 200,
+        "medianMs": 6.9,
+        "p95Ms": 7.7,
+        "longTasks": 0
+      },
+      "heapMiB": 11.6
+    },
+    {
+      "route": "/explore",
+      "width": 1024,
+      "height": 768,
+      "startup": {
+        "loadMs": 286,
+        "lcpMs": 268,
+        "cls": 0,
+        "scriptKiB": 261,
+        "imageKiB": 370,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 220,
+        "medianMs": 6.9,
+        "p95Ms": 7.2,
+        "longTasks": 0
+      },
+      "heapMiB": 15
+    },
+    {
+      "route": "/gallery",
+      "width": 1024,
+      "height": 768,
+      "startup": {
+        "loadMs": 153,
+        "lcpMs": 152,
+        "cls": 0,
+        "scriptKiB": 262,
+        "imageKiB": 161,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 231,
+        "medianMs": 6.9,
+        "p95Ms": 7.1,
+        "longTasks": 0
+      },
+      "heapMiB": 13.5
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "height": 768,
+      "startup": {
+        "loadMs": 146,
+        "lcpMs": 168,
+        "cls": 0.023,
+        "scriptKiB": 262,
+        "imageKiB": 129,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 227,
+        "medianMs": 6.9,
+        "p95Ms": 7.1,
+        "longTasks": 0
+      },
+      "heapMiB": 13.3
+    },
+    {
+      "route": "/explore",
+      "width": 390,
+      "height": 844,
+      "startup": {
+        "loadMs": 179,
+        "lcpMs": 196,
+        "cls": 0,
+        "scriptKiB": 261,
+        "imageKiB": 208,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 231,
+        "medianMs": 6.9,
+        "p95Ms": 7.1,
+        "longTasks": 0
+      },
+      "heapMiB": 17.4
+    }
+  ]
+}

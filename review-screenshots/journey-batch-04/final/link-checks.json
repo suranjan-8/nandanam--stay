@@ -1,0 +1,12 @@
+[
+  {
+    "width": 1440,
+    "input": "mouse",
+    "destination": "/experiences"
+  },
+  {
+    "width": 390,
+    "input": "touch",
+    "destination": "/amenities"
+  }
+]

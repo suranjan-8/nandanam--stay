@@ -1,0 +1,28 @@
+.source {
+  display: block;
+}
+
+.source :global(.curtain-unit-line),
+.source :global(.curtain-unit-line-mask) {
+  display: block;
+}
+
+.source :global(.curtain-unit-word),
+.source :global(.curtain-unit-word-mask) {
+  display: inline-block;
+}
+
+.source :global(.curtain-unit-line-mask),
+.source :global(.curtain-unit-word-mask) {
+  overflow: visible !important;
+}
+
+.source :global(.curtain-unit-word-mask) {
+  vertical-align: baseline !important;
+}
+
+:global([data-curtain-masked]) .source :global(.curtain-unit-line-mask),
+:global([data-curtain-masked]) .source :global(.curtain-unit-word-mask) {
+  /* Include italic overhangs and descenders without adding space to the layout. */
+  clip-path: inset(-0.18em -0.12em -0.24em);
+}

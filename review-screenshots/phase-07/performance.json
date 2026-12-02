@@ -1,0 +1,45 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "measurements": [
+    {
+      "route": "/journey",
+      "width": 1440,
+      "height": 900,
+      "startup": {
+        "loadMs": 451,
+        "lcpMs": 272,
+        "cls": 0,
+        "scriptKiB": 242,
+        "imageKiB": 113,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 65,
+        "medianMs": 27.7,
+        "p95Ms": 34.8,
+        "longTasks": 0
+      },
+      "heapMiB": 4.7
+    },
+    {
+      "route": "/journey",
+      "width": 390,
+      "height": 844,
+      "startup": {
+        "loadMs": 240,
+        "lcpMs": 244,
+        "cls": 0,
+        "scriptKiB": 242,
+        "imageKiB": 86,
+        "fontKiB": 102
+      },
+      "motion": {
+        "frames": 111,
+        "medianMs": 13.9,
+        "p95Ms": 20.8,
+        "longTasks": 0
+      },
+      "heapMiB": 6.1
+    }
+  ]
+}

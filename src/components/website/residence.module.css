@@ -1,0 +1,215 @@
+.page {
+  --editorial: var(--font-cormorant), Georgia, serif;
+  --rule: color-mix(in srgb, var(--forest) 29%, var(--ivory));
+  background: var(--ivory);
+  color: var(--forest);
+  font-family: var(--font-manrope), Arial, sans-serif;
+}
+
+.container, .outdoorContent {
+  width: min(100% - var(--homepage-rail) * 2, var(--homepage-width));
+  margin-inline: auto;
+}
+
+.arrival {
+  display: grid;
+  grid-template-columns: minmax(0, 0.51fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 3vw, 58px);
+  margin-top: clamp(18px, 1.4vw, 32px);
+}
+
+.arrivalCopy { padding-block: 8px; }
+.label, .sectionRule h2, .sectionRule p {
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: clamp(10px, 0.86vw, 15px);
+  font-weight: 800;
+  letter-spacing: 0.105em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.title, .sectionTitle {
+  font-family: var(--editorial);
+  font-weight: 600;
+  letter-spacing: -0.039em;
+}
+
+.title {
+  font-size: clamp(63px, 6.6vw, 118px);
+  line-height: 0.91;
+  margin-block: clamp(15px, 1.28vw, 24px) clamp(15px, 1.4vw, 28px);
+}
+
+.arrivalCopy > p:not(.label), .characterCopy > p:not(.label), .invitation > div > p:not(.label), .outdoorContent p:not(.label) {
+  max-width: 34ch;
+  font-size: clamp(14px, 1.12vw, 19px);
+  font-weight: 560;
+  line-height: 1.58;
+}
+
+.textLink, .outdoorLink, .book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: clamp(13px, 1.05vw, 18px);
+  font-weight: 800;
+  text-underline-offset: 4px;
+}
+
+.textLink { text-decoration: underline; }
+.arrivalCopy .textLink { margin-top: clamp(10px, 1vw, 20px); }
+.textLink svg, .outdoorLink svg, .book svg { width: 17px; height: 17px; flex: none; transition: transform 0.23s ease; }
+.textLink:hover svg, .outdoorLink:hover svg, .book:hover svg { transform: translate(2px, -2px); }
+
+.arrivalPhoto, .columnPhoto, .roofPhoto {
+  position: relative;
+  overflow: clip;
+  background: var(--linen);
+}
+
+.arrivalPhoto {
+  aspect-ratio: 1.74;
+  border-radius: clamp(31px, 3.35vw, 49px);
+}
+
+.photoMotion, .outdoorPhoto { position: absolute; inset: -3% 0; }
+.arrivalPhoto img, .columnPhoto img, .roofPhoto img, .spaceMedia img, .outdoorPhoto img { object-fit: cover; }
+.arrivalPhoto img { object-position: center 32%; }
+
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 0.91fr) minmax(0, 1.09fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 52px);
+  margin-top: clamp(22px, 2vw, 40px);
+  border-block: 1px solid var(--rule);
+  padding-block: clamp(12px, 0.95vw, 20px);
+}
+
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.facts > div { display: flex; flex-direction: column-reverse; justify-content: end; padding-inline: clamp(9px, 2vw, 38px); }
+.facts > div:first-child { padding-inline-start: 5px; }
+.facts > div + div { border-left: 1px solid var(--rule); }
+.facts dt { font-size: clamp(11px, 1vw, 17px); font-weight: 650; line-height: 1.4; }
+.facts dd { font-family: var(--editorial); font-size: clamp(38px, 4.25vw, 68px); font-weight: 600; line-height: 0.95; }
+.elevation { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: clamp(10px, 2vw, 34px); }
+.elevation svg { width: 100%; height: auto; fill: none; stroke: var(--forest); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.elevation path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.elevation figcaption { padding-bottom: 8px; font-size: clamp(9px, 0.72vw, 13px); font-weight: 750; line-height: 1.5; }
+.elevation figcaption span { color: var(--muted); }
+
+.character {
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 1.06fr) minmax(0, 0.79fr);
+  align-items: center;
+  gap: clamp(21px, 3.35vw, 62px);
+  padding-block: clamp(22px, 2.65vw, 47px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.columnPhoto, .roofPhoto { border-radius: clamp(8px, 1vw, 17px); }
+.columnPhoto { aspect-ratio: 1.55; }
+.columnPhoto img { object-position: center top; transform: scale(2.2); transform-origin: 10% 0; }
+.roofPhoto { aspect-ratio: 1.5; align-self: end; margin-bottom: 9px; }
+.roofPhoto img { object-position: center 0%; transform: scale(1.95); transform-origin: 51% 5%; }
+.sectionTitle { font-size: clamp(38px, 4vw, 74px); line-height: 0.92; }
+.characterCopy .sectionTitle { margin-block: clamp(10px, 1vw, 17px); }
+
+.spacesSection { padding-top: clamp(21px, 2vw, 38px); scroll-margin-top: 15px; }
+.spacesSection:focus { outline: none; }
+.sectionRule { display: flex; align-items: center; gap: clamp(12px, 2.5vw, 40px); margin-bottom: clamp(12px, 1.25vw, 23px); }
+.sectionRule span { flex: 1; min-width: 10px; height: 1px; background: var(--rule); }
+.sectionRule p { text-align: right; }
+
+.spacesPanel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(260px, 0.7fr);
+  grid-template-rows: 1fr auto;
+  align-items: end;
+  gap: 15px;
+  min-height: clamp(310px, 26vw, 470px);
+  padding: clamp(24px, 3.05vw, 58px);
+  overflow: clip;
+  border-radius: clamp(22px, 2.2vw, 39px);
+  background: var(--forest);
+  color: var(--ivory);
+  touch-action: pan-y pinch-zoom;
+}
+
+.spaceMedia { position: absolute; z-index: -1; inset: 0; }
+.spaceMedia img { object-position: center 61%; }
+.spaceMedia[data-has-photo="true"]::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 48%, rgb(18 30 21 / 38%) 62%, rgb(18 30 21 / 95%) 83%);
+  content: "";
+}
+.spaceMedia[data-has-photo="false"] { background: color-mix(in srgb, var(--forest) 72%, var(--charcoal)); }
+.spaceMedia > p { position: absolute; inset: auto auto clamp(24px, 3vw, 50px) clamp(24px, 3vw, 50px); font-size: 12px; font-weight: 800; }
+.spaceMedia > p span { color: var(--linen); font-weight: 550; }
+.spaceCopy, .spaceControls { grid-column: 2; }
+.spaceCopy h3 { margin-bottom: 9px; font-family: var(--editorial); font-weight: 600; font-size: clamp(30px, 2.85vw, 51px); line-height: 0.98; }
+.spaceCopy p { max-width: 34ch; font-size: clamp(12px, 0.99vw, 17px); font-weight: 600; line-height: 1.5; }
+.spaceControls { display: flex; align-items: center; gap: 9px; margin-top: 4px; }
+.spaceControls button { display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid var(--ivory); border-radius: 50%; cursor: pointer; transition: color 0.2s ease, background-color 0.2s ease; }
+.spaceControls button:hover { background: var(--ivory); color: var(--forest); }
+.spaceControls svg { width: 18px; height: 18px; stroke-width: 1.45; }
+.spaceControls span { margin-left: auto; font-size: 12px; font-weight: 750; }
+.spacesPanel:focus-visible, .spacesPanel button:focus-visible, .outdoor a:focus-visible { outline-color: var(--ivory); outline-offset: -3px; }
+
+.outdoor {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--forest);
+  color: var(--ivory);
+}
+.outdoorPhoto { z-index: -1; }
+.outdoorPhoto img { object-position: center 68%; }
+.outdoorPhoto::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(16 30 20 / 94%), rgb(16 30 20 / 53%) 49%, rgb(16 30 20 / 18%) 79%, rgb(16 30 20 / 42%)); content: ""; }
+.outdoorContent { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: clamp(233px, 19vw, 353px); padding-block: 24px; }
+.outdoorContent .sectionTitle { margin-block: 11px; }
+.outdoorLink { flex: none; border: 1px solid var(--ivory); border-radius: 7px; padding-inline: 15px; }
+.outdoorLink:hover { background: var(--ivory); color: var(--forest); }
+
+.invitation { display: flex; align-items: center; justify-content: space-between; gap: 26px; padding-block: clamp(33px, 3.2vw, 62px); }
+.invitation .sectionTitle { margin-block: 10px; }
+.invitationActions { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.book { padding-inline: 16px; border-radius: 6px; border: 1px solid var(--forest); background: var(--forest); color: var(--ivory); }
+.book:hover { color: var(--forest); background: var(--ivory); }
+
+@media (max-width: 980px) {
+  .character { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) minmax(0, 0.77fr); gap: 20px; }
+  .arrival { grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr); }
+  .title { font-size: clamp(56px, 7.2vw, 76px); }
+  .arrivalPhoto { aspect-ratio: 1.42; }
+}
+
+@media (max-width: 760px) {
+  .arrival { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 9px; }
+  .arrivalCopy { padding-block: 2px; }
+  .title { font-size: clamp(57px, 12vw, 87px); }
+  .arrivalPhoto { aspect-ratio: 1.49; border-radius: 29px; }
+  .overview { grid-template-columns: 1fr; gap: 15px; padding-block: 15px; }
+  .elevation { gap: 10px; }
+  .character { grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr); gap: 13px; }
+  .characterCopy { grid-row: 1; grid-column: 1/-1; padding-bottom: 5px; }
+  .roofPhoto { margin-bottom: 0; }
+  .sectionRule p { font-size: 9px; letter-spacing: 0.06em; }
+  .spacesPanel { min-height: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; align-items: start; gap: 13px; padding: 0 0 17px; border-radius: 24px; }
+  .spaceMedia { position: relative; inset: auto; aspect-ratio: 1.78; grid-column: 1; }
+  .spaceMedia[data-has-photo="true"]::after { display: none; }
+  .spaceMedia > p { inset: auto 16px 15px; }
+  .spaceCopy, .spaceControls { grid-column: 1; margin-inline: 17px; }
+  .spaceCopy { min-height: 113px; }
+  .spaceCopy h3 { font-size: 35px; }
+  .outdoorContent, .invitation { align-items: start; flex-direction: column; justify-content: center; }
+  .outdoorContent { min-height: 263px; }
+  .outdoorPhoto img { object-position: 54% 68%; }
+  .outdoorPhoto::after { background: linear-gradient(90deg, rgb(16 30 20 / 86%), rgb(16 30 20 / 52%)); }
+}

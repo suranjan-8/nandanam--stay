@@ -1,0 +1,363 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "results": [
+    {
+      "w": 1440,
+      "h": 900,
+      "frames": [
+        {
+          "id": "groundRoom",
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/09-ground-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 587,
+          "bytes": 29618,
+          "duration": 9.699999988079071,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyMoody Moon",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "firstRoom",
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/10-first-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 587,
+          "bytes": 58466,
+          "duration": 3.5999999940395355,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyAntony Hyson Seltran",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "residence",
+          "width": "587px",
+          "height": "783px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/11-entire-residence.webp",
+          "loading": "lazy",
+          "naturalWidth": 587,
+          "bytes": 46666,
+          "duration": 5.0999999940395355,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographySankarkelothCC BY-SA 4.0 · cropped",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms#entire-residence"
+        }
+      ],
+      "motions": [
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        },
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        },
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        }
+      ]
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "frames": [
+        {
+          "id": "groundRoom",
+          "width": "524.797px",
+          "height": "700.016px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/09-ground-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 524,
+          "bytes": 0,
+          "duration": 58.70000001788139,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyMoody Moon",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "firstRoom",
+          "width": "524.797px",
+          "height": "700.016px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/10-first-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 524,
+          "bytes": 0,
+          "duration": 59.80000001192093,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyAntony Hyson Seltran",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "residence",
+          "width": "524.797px",
+          "height": "700.016px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/11-entire-residence.webp",
+          "loading": "lazy",
+          "naturalWidth": 524,
+          "bytes": 0,
+          "duration": 60.89999997615814,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographySankarkelothCC BY-SA 4.0 · cropped",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms#entire-residence"
+        }
+      ],
+      "motions": [
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        },
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        },
+        {
+          "start": "inset(13.44% 7.68% 14.4%)",
+          "middle": "inset(6.72% 3.84% 7.2%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.72% 3.84% 7.2%)"
+        }
+      ]
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "frames": [
+        {
+          "id": "groundRoom",
+          "width": "374.641px",
+          "height": "499.719px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/09-ground-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 399,
+          "bytes": 0,
+          "duration": 67.19999998807907,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyMoody Moon",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "firstRoom",
+          "width": "374.641px",
+          "height": "499.719px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/10-first-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 399,
+          "bytes": 0,
+          "duration": 70.59999999403954,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyAntony Hyson Seltran",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "residence",
+          "width": "374.641px",
+          "height": "499.719px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "640",
+          "source": "/images/illustrative/journey/photography/11-entire-residence.webp",
+          "loading": "lazy",
+          "naturalWidth": 399,
+          "bytes": 0,
+          "duration": 77,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographySankarkelothCC BY-SA 4.0 · cropped",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms#entire-residence"
+        }
+      ],
+      "motions": [
+        {
+          "start": "inset(13.4531% 7.6875% 14.4141%)",
+          "middle": "inset(6.7266% 3.8438% 7.207%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7266% 3.8438% 7.207%)"
+        },
+        {
+          "start": "inset(13.4531% 7.6875% 14.4141%)",
+          "middle": "inset(6.7266% 3.8438% 7.207%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7266% 3.8438% 7.207%)"
+        },
+        {
+          "start": "inset(13.4531% 7.6875% 14.4141%)",
+          "middle": "inset(6.7266% 3.8438% 7.207%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7266% 3.8438% 7.207%)"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "frames": [
+        {
+          "id": "groundRoom",
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "384",
+          "source": "/images/illustrative/journey/photography/09-ground-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 273,
+          "bytes": 14566,
+          "duration": 44.10000002384186,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyMoody Moon",
+          "creditInViewport": true,
+          "tall": 29,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "firstRoom",
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "384",
+          "source": "/images/illustrative/journey/photography/10-first-floor.webp",
+          "loading": "lazy",
+          "naturalWidth": 273,
+          "bytes": 25208,
+          "duration": 48.29999998211861,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographyAntony Hyson Seltran",
+          "creditInViewport": true,
+          "tall": 47,
+          "pageOverflow": 0,
+          "cta": "/rooms"
+        },
+        {
+          "id": "residence",
+          "width": "268.641px",
+          "height": "358.328px",
+          "aspect": "587 / 783",
+          "fit": "cover",
+          "clip": "inset(0%)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "requestWidth": "384",
+          "source": "/images/illustrative/journey/photography/11-entire-residence.webp",
+          "loading": "lazy",
+          "naturalWidth": 273,
+          "bytes": 23842,
+          "duration": 50.39999997615814,
+          "provenance": "illustrative",
+          "credit": "Illustrative photographySankarkelothCC BY-SA 4.0 · cropped",
+          "creditInViewport": true,
+          "tall": 47,
+          "pageOverflow": 0,
+          "cta": "/rooms#entire-residence"
+        }
+      ],
+      "motions": [
+        {
+          "start": "inset(13.436% 7.6777% 14.3957%)",
+          "middle": "inset(6.7346% 3.8483% 7.2156%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7346% 3.8483% 7.2156%)"
+        },
+        {
+          "start": "inset(13.436% 7.6777% 14.3957%)",
+          "middle": "inset(6.7346% 3.8483% 7.2156%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7346% 3.8483% 7.2156%)"
+        },
+        {
+          "start": "inset(13.436% 7.6777% 14.3957%)",
+          "middle": "inset(6.7346% 3.8483% 7.2156%)",
+          "end": "inset(0%)",
+          "reverse": "inset(6.7346% 3.8483% 7.2156%)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "http": []
+}

@@ -1,0 +1,284 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "geometry": {
+    "s": 1998,
+    "d": 2993,
+    "w": 1425
+  },
+  "marks": [
+    [
+      "01-approach",
+      {
+        "y": 1998,
+        "stageTop": 0,
+        "trackX": 0,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 0.9597,
+        "playing": true,
+        "x": 1176.59375,
+        "yTop": -9,
+        "xRight": 1797.59375,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "02-approach-to-threshold",
+      {
+        "y": 2425,
+        "stageTop": 0,
+        "trackX": -426.999,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 1.4315,
+        "playing": true,
+        "x": 749.594482421875,
+        "yTop": -9,
+        "xRight": 1370.594482421875,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "03-shared-canopy",
+      {
+        "y": 2853,
+        "stageTop": 0,
+        "trackX": -855.001,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 1.856,
+        "playing": true,
+        "x": 321.59246826171875,
+        "yTop": -9,
+        "xRight": 942.5924682617188,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "04-threshold",
+      {
+        "y": 3182,
+        "stageTop": 0,
+        "trackX": -1184,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 2.2745,
+        "playing": true,
+        "x": -7.4071044921875,
+        "yTop": -9,
+        "xRight": 613.5928955078125,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "05-verandah",
+      {
+        "y": 3675,
+        "stageTop": 0,
+        "trackX": -1677,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 2.704,
+        "playing": true,
+        "x": -500.4051513671875,
+        "yTop": -9,
+        "xRight": 120.5948486328125,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "06-threshold-to-palakkad",
+      {
+        "y": 4168,
+        "stageTop": 0,
+        "trackX": -2170,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 2.7256,
+        "playing": false,
+        "x": -993.406005859375,
+        "yTop": -9,
+        "xRight": -372.406005859375,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "07-palakkad-entry",
+      {
+        "y": 4563,
+        "stageTop": 0,
+        "trackX": -2565,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 2.7256,
+        "playing": false,
+        "x": -1388.4072265625,
+        "yTop": -9,
+        "xRight": -767.4072265625,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ],
+    [
+      "08-palakkad",
+      {
+        "y": 4991,
+        "stageTop": 0,
+        "trackX": -2993,
+        "asset": "url(\"http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-plaster.webp\")",
+        "repeat": "no-repeat",
+        "position": "sticky",
+        "tiles": [
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ],
+          [
+            "rgba(0, 0, 0, 0)",
+            "none"
+          ]
+        ],
+        "slots": 1,
+        "time": 2.7256,
+        "playing": false,
+        "x": -1816.40625,
+        "yTop": -9,
+        "xRight": -1195.40625,
+        "width": 621,
+        "shared": true,
+        "events": []
+      }
+    ]
+  ],
+  "errors": [],
+  "http": []
+}

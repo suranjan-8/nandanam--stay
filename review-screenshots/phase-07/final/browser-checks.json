@@ -1,0 +1,40 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "wide": {
+    "distance": 2722,
+    "halfway": -1361,
+    "reverse": -1361,
+    "final": -2722,
+    "openingFirstThreshold": "30.564%"
+  },
+  "layout": [
+    {
+      "w": 1280,
+      "h": 720,
+      "horizontal": true
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "horizontal": true
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "horizontal": false
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "horizontal": false
+    },
+    {
+      "w": 360,
+      "h": 780,
+      "horizontal": false
+    }
+  ],
+  "reducedMotion": "vertical, no pin or scripted opening mask",
+  "consoleErrors": [],
+  "httpFailures": []
+}

@@ -1,0 +1,50 @@
+{
+  "booking": {
+    "path": "?mode=rooms&room=room-5&checkIn=2099-03-01&checkOut=2099-03-04&guests=1",
+    "summary": "Your preview selectionAccommodation Room 05Check-in1 Mar 2099Check-out4 Mar 2099Guests1Nights3Return to Room 05",
+    "admin": 0
+  },
+  "history": {
+    "departureScroll": 620,
+    "backRestored": true,
+    "forwardTop": true
+  },
+  "contexts": [
+    [
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "directions": [
+    "https://www.google.com/maps/dir/?api=1&destination=10.7637251,76.6566885",
+    "https://www.google.com/maps/dir/?api=1&destination=10.8604466,76.6222623",
+    "https://www.google.com/maps/dir/?api=1&destination=10.794928,76.647908",
+    "https://www.google.com/maps/dir/?api=1&destination=10.8309256,76.6836488",
+    "https://www.google.com/maps/dir/?api=1&destination=10.6139,76.6908"
+  ],
+  "mobileLinks": [
+    "/residence",
+    "/rooms",
+    "/amenities",
+    "/experiences",
+    "/explore",
+    "/gallery",
+    "/information",
+    "/contact",
+    "/booking"
+  ]
+}

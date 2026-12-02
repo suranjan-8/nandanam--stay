@@ -1,0 +1,10 @@
+# Journey lifestyle and amenities photography
+
+All four photographs are illustrative and depict spaces outside Nandanam Stay. Each source permits commercial website use and cropping under the [Pexels License](https://www.pexels.com/license/). The original JPEGs are retained in `originals/` beside this record. Website derivatives are rendered as responsive WebP files from `public/images/illustrative/journey/photography/`.
+
+| Image | Photograph and provenance | Verified original | Original JPEG | Website WebP |
+| --- | --- | --- | --- | --- |
+| 12 · Places to Gather | Kerala living room with timber seating and an exposed brick wall, by **Shafi_fotumcatcher**. [Source and credit](https://www.pexels.com/photo/cozy-living-room-with-brick-accent-wall-in-kerala-34946066/) · [Original file](https://images.pexels.com/photos/34946066/pexels-photo-34946066.jpeg) | 4082 × 6123 | `originals/12-places-to-gather.jpg` | `12-kerala-living-room.webp` |
+| 13 · Reading Room | Wood-paneled reading corner with a chair and bookshelves, by **Gül Işık**. [Source and credit](https://www.pexels.com/photo/books-on-shelves-behind-chair-16433564/) · [Original file](https://images.pexels.com/photos/16433564/pexels-photo-16433564.jpeg) | 6890 × 4593 | `originals/13-reading-room.jpg` | `13-reading-room.webp` |
+| 14 · Garden | Stepping stone path through a palm garden in Pariyaram, Kerala, by **Suraj**. [Source and credit](https://www.pexels.com/photo/palm-trees-around-garden-16884578/) · [Original file](https://images.pexels.com/photos/16884578/pexels-photo-16884578.jpeg) | 3024 × 4032 | `originals/14-garden.jpg` | `14-pariyaram-garden.webp` |
+| 15 · Shared Interiors | Contemporary Kerala residential dining area with timber furniture and side daylight, by **Shafi_fotumcatcher**. [Source and credit](https://www.pexels.com/photo/contemporary-dining-area-in-kerala-home-interior-34946215/) · [Original file](https://images.pexels.com/photos/34946215/pexels-photo-34946215.jpeg) | 6123 × 4082 | `originals/15-shared-interiors.jpg` | `15-shared-interiors.webp` |

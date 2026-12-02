@@ -1,0 +1,463 @@
+.section {
+  --inset: max(var(--margin), calc((100% - 1584px) / 2), 6.3vw);
+  --rule: color-mix(in srgb, var(--muted) 52%, var(--ivory));
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding-block: clamp(44px, 3.92vw, 76px) clamp(50px, 3.5vw, 66px);
+  background: color-mix(in srgb, var(--ivory) 94%, var(--timber));
+  color: var(--charcoal);
+}
+
+.section::before,
+.section::after {
+  position: absolute;
+  z-index: -1;
+  background: url("/images/illustrative/accommodation/foliage-shadow.webp") center / contain no-repeat;
+  content: "";
+  pointer-events: none;
+}
+
+.section::before {
+  inset: -13% -6% auto auto;
+  width: min(70%, 1260px);
+  aspect-ratio: 1.9;
+  opacity: 0.35;
+}
+
+.section::after {
+  inset: auto auto -19% -22%;
+  width: min(47%, 820px);
+  aspect-ratio: 1.7;
+  opacity: 0.17;
+  transform: rotate(155deg);
+}
+
+.definitions {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.kicker,
+.footer {
+  margin-inline: var(--inset);
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 2.85vw, 48px);
+  color: var(--charcoal);
+  font-size: clamp(9px, 0.86vw, 14px);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.rule {
+  height: 1px;
+  min-width: 12px;
+  flex: 1;
+  margin-inline-end: clamp(0px, 3.75vw, 64px);
+  background: var(--rule);
+}
+
+.composition {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: clamp(25px, 3.25vw, 55px);
+}
+
+.copy {
+  z-index: 1;
+  width: min(42vw, 720px);
+  min-width: 0;
+  grid-area: 1 / 1;
+  align-self: start;
+  margin-inline-start: var(--inset);
+  padding-top: clamp(28px, 2.7vw, 48px);
+}
+
+.visual {
+  position: relative;
+  width: 67.7%;
+  min-width: 0;
+  grid-area: 1 / 1;
+  justify-self: end;
+}
+
+.heading {
+  color: var(--forest);
+  font-size: clamp(46px, 6.55vw, 116px);
+  letter-spacing: -0.029em;
+  line-height: 0.87;
+}
+
+.description {
+  margin-top: clamp(24px, 4.32vw, 73px);
+  color: var(--muted);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(22px, 1.83vw, 31px);
+  font-weight: 500;
+  line-height: 1.04;
+}
+
+.tabs {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  gap: clamp(16px, 3.46vw, 59px);
+  margin-top: clamp(16px, 3.55vw, 60px);
+}
+
+.tab,
+.roomButton {
+  position: relative;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.tab {
+  padding-inline: 1px;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(18px, 1.62vw, 28px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tab::before,
+.tab::after,
+.roomButton::before,
+.roomButton::after,
+.link::before,
+.link::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: var(--rule);
+  content: "";
+}
+
+.tab::after,
+.roomButton::after,
+.link::after {
+  height: 2px;
+  background: var(--forest);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 260ms ease;
+}
+
+.tab:is([aria-selected="true"], :hover, :focus-visible),
+.roomButton:is([aria-pressed="true"], :hover, :focus-visible) {
+  color: var(--forest);
+}
+
+.tab:is([aria-selected="true"], :hover, :focus-visible)::after,
+.roomButton:is([aria-pressed="true"], :hover, :focus-visible)::after,
+.link:is(:hover, :focus-visible)::after {
+  transform: scaleX(1);
+}
+
+.opening {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  min-height: 320px;
+  max-height: 740px;
+  aspect-ratio: 1.75;
+  background: var(--linen);
+  clip-path: url("#accommodation-opening");
+}
+
+.opening:focus-visible {
+  outline: none;
+}
+
+.opening:focus-visible::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border-right: 3px solid var(--ivory);
+  border-bottom: 3px solid var(--ivory);
+  content: "";
+}
+
+.reveal {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0% 0% 0% 0%);
+}
+
+.parallax {
+  position: absolute;
+  inset: -4% 0;
+}
+
+.frame {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.frame[data-previous="true"] {
+  opacity: 1;
+}
+
+.frame[data-active="true"] {
+  z-index: 1;
+  opacity: 1;
+}
+
+.parallax[data-has-selection="true"] .frame[data-active="true"] {
+  animation: photograph-appear 700ms ease-in-out both;
+}
+
+@keyframes photograph-appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.frame img {
+  object-fit: cover;
+  object-position: 61% 52%;
+}
+
+.frame:first-child img {
+  object-position: 55% 61%;
+}
+
+.disclosure {
+  position: absolute;
+  inset: calc(100% + 4px) var(--inset) auto auto;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: right;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(14px, 2vw, 34px);
+  margin-top: clamp(20px, 1.25vw, 27px);
+}
+
+.details {
+  animation: details-appear 330ms ease-out both;
+}
+
+.details p {
+  margin-top: 8px;
+  color: var(--charcoal);
+  font-size: clamp(9px, 0.83vw, 14px);
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.details h3 {
+  color: var(--charcoal);
+  font-size: clamp(28px, 2.6vw, 46px);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -0.023em;
+  line-height: 0.95;
+}
+
+.roomPrefix {
+  margin-inline-end: 0.55em;
+  font-size: 0.64em;
+  vertical-align: 0.22em;
+}
+
+@keyframes details-appear {
+  from {
+    opacity: 0.35;
+    transform: translateY(4px);
+  }
+}
+
+.roomSelectors {
+  display: flex;
+  gap: clamp(6px, 1.3vw, 22px);
+}
+
+.roomButton {
+  width: clamp(44px, 3.1vw, 54px);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(18px, 1.5vw, 26px);
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  width: fit-content;
+  min-height: 44px;
+  grid-column: 3;
+  align-items: center;
+  justify-self: end;
+  gap: clamp(8px, 0.95vw, 16px);
+  color: var(--charcoal);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(16px, 1.42vw, 25px);
+  font-weight: 600;
+}
+
+.link::before {
+  background: var(--forest);
+}
+
+.link svg {
+  flex-shrink: 0;
+  transition: transform 240ms ease;
+}
+
+.link:is(:hover, :focus-visible) svg {
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 1023px) {
+  .rule {
+    margin-inline-end: 0;
+  }
+
+  .copy {
+    width: 40%;
+  }
+
+  .visual {
+    width: 61%;
+  }
+
+  .description {
+    margin-top: 24px;
+  }
+
+  .tabs {
+    gap: 22px;
+    margin-top: 18px;
+  }
+
+  .heading {
+    font-size: clamp(43px, 6.1vw, 72px);
+  }
+
+  .opening {
+    min-height: 0;
+    aspect-ratio: 1.44;
+    clip-path: url("#accommodation-opening-compact");
+  }
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding-block: 44px 48px;
+  }
+
+  .section::before {
+    inset: -3% -18% auto auto;
+    width: 90%;
+    opacity: 0.25;
+  }
+
+  .section::after {
+    content: none;
+  }
+
+  .composition {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 27px;
+    margin-top: 29px;
+  }
+
+  .copy {
+    width: auto;
+    grid-area: auto;
+    padding-block: 0;
+    padding-inline-end: var(--inset);
+  }
+
+  .visual {
+    width: calc(100% - var(--inset));
+    grid-area: auto;
+  }
+
+  .heading {
+    font-size: clamp(52px, 12vw, 78px);
+  }
+
+  .description {
+    margin-top: 19px;
+  }
+
+  .tabs {
+    gap: 25px;
+    margin-top: 12px;
+  }
+
+  .tab {
+    font-size: 20px;
+  }
+
+  .opening {
+    min-height: 0;
+    aspect-ratio: 1.4;
+  }
+
+  .footer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 9px 16px;
+    margin-top: 27px;
+  }
+
+  .roomSelectors {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: start;
+  }
+
+  .link {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 430px) {
+  .footer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .link {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .roomSelectors {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .roomButton {
+    width: auto;
+    min-width: 44px;
+    flex: 1;
+  }
+}
+
+@media (max-width: 360px) {
+  .tabs {
+    gap: 16px;
+  }
+
+  .tab {
+    font-size: 17px;
+  }
+}

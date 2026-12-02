@@ -1,0 +1,2572 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "results": {
+    "390": {
+      "gathering": {
+        "enter": {
+          "id": "gathering",
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(8.8477% 3.4029% 12.2506%)",
+          "photoTransform": "matrix(1.1541, 0, 0, 1.1541, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 15.8293)",
+          "rect": {
+            "x": 0,
+            "y": 598.0635986328125,
+            "width": 390,
+            "height": 459.125,
+            "top": 598.0635986328125,
+            "right": 390,
+            "bottom": 1057.1885986328125,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "750",
+          "bytes": 45928,
+          "timeMs": 604.9000000059605,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 448,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 4795,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 0.7085,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "gathering",
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(4.5685% 1.7571% 6.3257%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 8.48417)",
+          "rect": {
+            "x": 0,
+            "y": 320.7185363769531,
+            "width": 390,
+            "height": 459.1249694824219,
+            "top": 320.7185363769531,
+            "right": 390,
+            "bottom": 779.843505859375,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "750",
+          "bytes": 45928,
+          "timeMs": 604.9000000059605,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 448,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 5065,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 1.5259,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "gathering",
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(1.4939% 0.5746% 2.0685%)",
+          "photoTransform": "matrix(1.1083, 0, 0, 1.1083, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 3.20699)",
+          "rect": {
+            "x": 0,
+            "y": 121.44136047363281,
+            "width": 390,
+            "height": 459.12506103515625,
+            "top": 121.44136047363281,
+            "right": 390,
+            "bottom": 580.5664215087891,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "750",
+          "bytes": 45928,
+          "timeMs": 604.9000000059605,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 448,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 5259,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 2.3484,
+              "rate": 1.08
+            },
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 0.7689,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "gathering",
+          "width": "390px",
+          "height": "459.125px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(4.5685% 1.7571% 6.3257%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 8.48417)",
+          "rect": {
+            "x": 0,
+            "y": 320.7185363769531,
+            "width": 390,
+            "height": 459.1249694824219,
+            "top": 320.7185363769531,
+            "right": 390,
+            "bottom": 779.843505859375,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "750",
+          "bytes": 45928,
+          "timeMs": 604.9000000059605,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 448,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 5065,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 3.2417,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "library": {
+        "enter": {
+          "id": "library",
+          "width": "200.281px",
+          "height": "150.141px",
+          "aspect": "855 / 641",
+          "clip": "inset(5.7805% 2.2233% 8.0038%)",
+          "photoTransform": "matrix(1.135, 0, 0, 1.135, 0, 0)",
+          "transform": "matrix(0.999585, -0.0288027, 0.0288027, 0.999585, 0, 3.45474)",
+          "rect": {
+            "x": 156.4105682373047,
+            "y": 583.1953125,
+            "width": 204.52259826660156,
+            "height": 155.84698486328125,
+            "top": 583.1953125,
+            "right": 360.93316650390625,
+            "bottom": 739.0422973632812,
+            "left": 156.4105682373047
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "384",
+          "bytes": 10648,
+          "timeMs": 221.2999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 234,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 5737,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 2.5611,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "library",
+          "width": "200.281px",
+          "height": "150.141px",
+          "aspect": "855 / 641",
+          "clip": "inset(2.0957% 0.806% 2.9017%)",
+          "photoTransform": "matrix(1.1121, 0, 0, 1.1121, 0, 0)",
+          "transform": "matrix(0.999859, -0.016784, 0.016784, 0.999859, 0, 1.38655)",
+          "rect": {
+            "x": 157.28536987304688,
+            "y": 312.31011962890625,
+            "width": 202.77301025390625,
+            "height": 153.48101806640625,
+            "top": 312.31011962890625,
+            "right": 360.0583801269531,
+            "bottom": 465.7911376953125,
+            "left": 157.28536987304688
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "384",
+          "bytes": 10648,
+          "timeMs": 221.2999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 234,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6007,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 3.387,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "library",
+          "width": "200.281px",
+          "height": "150.141px",
+          "aspect": "855 / 641",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0956, 0, 0, 1.0956, 0, 0)",
+          "transform": "matrix(0.999967, -0.00814711, 0.00814711, 0.999967, 0, -0.0995432)",
+          "rect": {
+            "x": 157.9229736328125,
+            "y": 117.68084716796875,
+            "width": 201.497802734375,
+            "height": 151.767333984375,
+            "top": 117.68084716796875,
+            "right": 359.4207763671875,
+            "bottom": 269.44818115234375,
+            "left": 157.9229736328125
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "384",
+          "bytes": 10648,
+          "timeMs": 221.2999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 234,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6201,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 0.7284,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "library",
+          "width": "200.281px",
+          "height": "150.141px",
+          "aspect": "855 / 641",
+          "clip": "inset(2.0957% 0.806% 2.9017%)",
+          "photoTransform": "matrix(1.1121, 0, 0, 1.1121, 0, 0)",
+          "transform": "matrix(0.999859, -0.016784, 0.016784, 0.999859, 0, 1.38655)",
+          "rect": {
+            "x": 157.28536987304688,
+            "y": 312.31011962890625,
+            "width": 202.77301025390625,
+            "height": 153.48101806640625,
+            "top": 312.31011962890625,
+            "right": 360.0583801269531,
+            "bottom": 465.7911376953125,
+            "left": 157.28536987304688
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "384",
+          "bytes": 10648,
+          "timeMs": 221.2999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 234,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6007,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 4.2347,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "garden": {
+        "enter": {
+          "id": "garden",
+          "width": "107.844px",
+          "height": "143.641px",
+          "aspect": "488 / 650",
+          "clip": "inset(5.1937% 1.9976% 7.1912%)",
+          "photoTransform": "matrix(1.1314, 0, 0, 1.1314, 0, 0)",
+          "transform": "matrix(0.999638, -0.0268888, 0.0268888, 0.999638, 0, 2.99002)",
+          "rect": {
+            "x": 29.275835037231445,
+            "y": 583.7067260742188,
+            "width": 111.66708374023438,
+            "height": 146.48846435546875,
+            "top": 583.7067260742188,
+            "right": 140.94291877746582,
+            "bottom": 730.1951904296875,
+            "left": 29.275835037231445
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 441.10000002384186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 124,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 5780,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.0867,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "garden",
+          "width": "107.844px",
+          "height": "143.641px",
+          "aspect": "488 / 650",
+          "clip": "inset(1.5089% 0.5803% 2.0892%)",
+          "photoTransform": "matrix(1.1084, 0, 0, 1.1084, 0, 0)",
+          "transform": "matrix(0.999889, -0.0148697, 0.0148697, 0.999889, 0, 1.01137)",
+          "rect": {
+            "x": 30.125518798828125,
+            "y": 312.358154296875,
+            "width": 109.96771240234375,
+            "height": 145.22833251953125,
+            "top": 312.358154296875,
+            "right": 140.09323120117188,
+            "bottom": 457.58648681640625,
+            "left": 30.125518798828125
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 441.10000002384186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 124,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6050,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.9196,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "garden",
+          "width": "107.844px",
+          "height": "143.641px",
+          "aspect": "488 / 650",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0919, 0, 0, 1.0919, 0, 0)",
+          "transform": "matrix(0.999981, -0.00623253, 0.00623253, 0.999981, 0, -0.410381)",
+          "rect": {
+            "x": 30.740924835205078,
+            "y": 117.39556884765625,
+            "width": 108.73689270019531,
+            "height": 144.30999755859375,
+            "top": 117.39556884765625,
+            "right": 139.4778175354004,
+            "bottom": 261.70556640625,
+            "left": 30.740924835205078
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 441.10000002384186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 124,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6244,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 1.6271,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "garden",
+          "width": "107.844px",
+          "height": "143.641px",
+          "aspect": "488 / 650",
+          "clip": "inset(1.5089% 0.5803% 2.0892%)",
+          "photoTransform": "matrix(1.1084, 0, 0, 1.1084, 0, 0)",
+          "transform": "matrix(0.999889, -0.0148697, 0.0148697, 0.999889, 0, 1.01137)",
+          "rect": {
+            "x": 30.125518798828125,
+            "y": 312.358154296875,
+            "width": 109.96771240234375,
+            "height": 145.22833251953125,
+            "top": 312.358154296875,
+            "right": 140.09323120117188,
+            "bottom": 457.58648681640625,
+            "left": 30.125518798828125
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 441.10000002384186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 124,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6050,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 6.7486,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "interiors": {
+        "enter": {
+          "id": "interiors",
+          "width": "347.281px",
+          "height": "217.062px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.098, 0, 0, 1.098, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.177123)",
+          "rect": {
+            "x": 31.1875,
+            "y": 582.7396240234375,
+            "width": 347.28125,
+            "height": 217.0625,
+            "top": 582.7396240234375,
+            "right": 378.46875,
+            "bottom": 799.8021240234375,
+            "left": 31.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "640",
+          "bytes": 23056,
+          "timeMs": 222,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 390,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6172,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 2.55,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "interiors",
+          "width": "347.281px",
+          "height": "217.062px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0751, 0, 0, 1.0751, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -2.81291)",
+          "rect": {
+            "x": 31.1875,
+            "y": 309.74957275390625,
+            "width": 347.28125,
+            "height": 217.0625,
+            "top": 309.74957275390625,
+            "right": 378.46875,
+            "bottom": 526.8120727539062,
+            "left": 31.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "640",
+          "bytes": 23056,
+          "timeMs": 222,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 390,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6442,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 3.37,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "interiors",
+          "width": "347.281px",
+          "height": "217.062px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0586, 0, 0, 1.0586, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -4.9614)",
+          "rect": {
+            "x": 31.1875,
+            "y": 113.60107421875,
+            "width": 347.28125,
+            "height": 217.0625,
+            "top": 113.60107421875,
+            "right": 378.46875,
+            "bottom": 330.66357421875,
+            "left": 31.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "640",
+          "bytes": 23056,
+          "timeMs": 222,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 390,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6636,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 4.1944,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "interiors",
+          "width": "347.281px",
+          "height": "217.062px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0751, 0, 0, 1.0751, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -2.81291)",
+          "rect": {
+            "x": 31.1875,
+            "y": 309.74957275390625,
+            "width": 347.28125,
+            "height": 217.0625,
+            "top": 309.74957275390625,
+            "right": 378.46875,
+            "bottom": 526.8120727539062,
+            "left": 31.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "640",
+          "bytes": 23056,
+          "timeMs": 222,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 390,
+          "credit": "Illustrative photo",
+          "viewHeight": 844,
+          "scroll": 6442,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 5.0718,
+              "rate": 1.08
+            }
+          ]
+        }
+      }
+    },
+    "768": {
+      "gathering": {
+        "enter": {
+          "id": "gathering",
+          "width": "753px",
+          "height": "665.797px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(8.8592% 3.4074% 12.2666%)",
+          "photoTransform": "matrix(1.1542, 0, 0, 1.1542, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 22.9833)",
+          "rect": {
+            "x": 0,
+            "y": 729.7333374023438,
+            "width": 753,
+            "height": 665.7969360351562,
+            "top": 729.7333374023438,
+            "right": 753,
+            "bottom": 1395.5302734375,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1080",
+          "bytes": 86342,
+          "timeMs": 679.7999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 883,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 5900,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 0.7891,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "gathering",
+          "width": "753px",
+          "height": "665.797px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(4.5747% 1.7595% 6.3342%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 12.3186)",
+          "rect": {
+            "x": 0,
+            "y": 391.0685729980469,
+            "width": 753,
+            "height": 665.796875,
+            "top": 391.0685729980469,
+            "right": 753,
+            "bottom": 1056.8654479980469,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1080",
+          "bytes": 86342,
+          "timeMs": 679.7999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 883,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 6228,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 1.61,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "gathering",
+          "width": "753px",
+          "height": "665.797px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(1.5051% 0.5789% 2.0839%)",
+          "photoTransform": "matrix(1.1084, 0, 0, 1.1084, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 4.67855)",
+          "rect": {
+            "x": 0,
+            "y": 148.42855834960938,
+            "width": 753,
+            "height": 665.796875,
+            "top": 148.42855834960938,
+            "right": 753,
+            "bottom": 814.2254333496094,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1080",
+          "bytes": 86342,
+          "timeMs": 679.7999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 883,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 6463,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 2.4482,
+              "rate": 1.08
+            },
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 0.777,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "gathering",
+          "width": "753px",
+          "height": "665.797px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(4.5747% 1.7595% 6.3342%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 12.3186)",
+          "rect": {
+            "x": 0,
+            "y": 391.0685729980469,
+            "width": 753,
+            "height": 665.796875,
+            "top": 391.0685729980469,
+            "right": 753,
+            "bottom": 1056.8654479980469,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1080",
+          "bytes": 86342,
+          "timeMs": 679.7999999821186,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 883,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 6228,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 3.2727,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "library": {
+        "enter": {
+          "id": "library",
+          "width": "384.625px",
+          "height": "288.344px",
+          "aspect": "855 / 641",
+          "clip": "inset(7.1288% 2.7418% 9.8706%)",
+          "photoTransform": "matrix(1.1434, 0, 0, 1.1434, 0, 0)",
+          "transform": "matrix(0.999449, -0.0331988, 0.0331988, 0.999449, 0, 8.08833)",
+          "rect": {
+            "x": 302.2415466308594,
+            "y": 708.2676391601562,
+            "width": 393.9856262207031,
+            "height": 300.95391845703125,
+            "top": 708.2676391601562,
+            "right": 696.2271728515625,
+            "bottom": 1009.2215576171875,
+            "left": 302.2415466308594
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "640",
+          "bytes": 22748,
+          "timeMs": 373.19999998807907,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 6960,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 1.6184,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "library",
+          "width": "384.625px",
+          "height": "288.344px",
+          "aspect": "855 / 641",
+          "clip": "inset(3.6776% 1.4145% 5.0921%)",
+          "photoTransform": "matrix(1.1219, 0, 0, 1.1219, 0, 0)",
+          "transform": "matrix(0.999759, -0.021944, 0.021944, 0.999759, 0, 4.36812)",
+          "rect": {
+            "x": 303.8044738769531,
+            "y": 378.6671142578125,
+            "width": 390.8597717285156,
+            "height": 296.7144775390625,
+            "top": 378.6671142578125,
+            "right": 694.6642456054688,
+            "bottom": 675.381591796875,
+            "left": 303.8044738769531
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "640",
+          "bytes": 22748,
+          "timeMs": 373.19999998807907,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7288,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 2.4506,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "library",
+          "width": "384.625px",
+          "height": "288.344px",
+          "aspect": "855 / 641",
+          "clip": "inset(1.1944% 0.4594% 1.6538%)",
+          "photoTransform": "matrix(1.1064, 0, 0, 1.1064, 0, 0)",
+          "transform": "matrix(0.999904, -0.0138453, 0.0138453, 0.999904, 0, 1.69114)",
+          "rect": {
+            "x": 304.9442138671875,
+            "y": 141.52670288085938,
+            "width": 388.580322265625,
+            "height": 293.641357421875,
+            "top": 141.52670288085938,
+            "right": 693.5245361328125,
+            "bottom": 435.1680603027344,
+            "left": 304.9442138671875
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "640",
+          "bytes": 22748,
+          "timeMs": 373.19999998807907,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7524,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 3.2861,
+              "rate": 1.08
+            },
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 0.7697,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "library",
+          "width": "384.625px",
+          "height": "288.344px",
+          "aspect": "855 / 641",
+          "clip": "inset(3.6776% 1.4145% 5.0921%)",
+          "photoTransform": "matrix(1.1219, 0, 0, 1.1219, 0, 0)",
+          "transform": "matrix(0.999759, -0.021944, 0.021944, 0.999759, 0, 4.36812)",
+          "rect": {
+            "x": 303.8044738769531,
+            "y": 378.6671142578125,
+            "width": 390.8597717285156,
+            "height": 296.7144775390625,
+            "top": 378.6671142578125,
+            "right": 694.6642456054688,
+            "bottom": 675.381591796875,
+            "left": 303.8044738769531
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "640",
+          "bytes": 22748,
+          "timeMs": 373.19999998807907,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7288,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 4.1075,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "garden": {
+        "enter": {
+          "id": "garden",
+          "width": "207.094px",
+          "height": "275.828px",
+          "aspect": "488 / 650",
+          "clip": "inset(6.2765% 2.414% 8.6906%)",
+          "photoTransform": "matrix(1.1381, 0, 0, 1.1381, 0, 0)",
+          "transform": "matrix(0.999537, -0.0304199, 0.0304199, 0.999537, 0, 6.85847)",
+          "rect": {
+            "x": 57.29009246826172,
+            "y": 710.9911499023438,
+            "width": 215.3885498046875,
+            "height": 282.000244140625,
+            "top": 710.9911499023438,
+            "right": 272.6786422729492,
+            "bottom": 992.9913940429688,
+            "left": 57.29009246826172
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 365,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 245,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7041,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 4.9319,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "garden",
+          "width": "207.094px",
+          "height": "275.828px",
+          "aspect": "488 / 650",
+          "clip": "inset(2.8253% 1.0867% 3.912%)",
+          "photoTransform": "matrix(1.1166, 0, 0, 1.1166, 0, 0)",
+          "transform": "matrix(0.999816, -0.0191643, 0.0191643, 0.999816, 0, 3.29946)",
+          "rect": {
+            "x": 58.81349182128906,
+            "y": 380.55914306640625,
+            "width": 212.34178161621094,
+            "height": 279.74627685546875,
+            "top": 380.55914306640625,
+            "right": 271.1552734375,
+            "bottom": 660.305419921875,
+            "left": 58.81349182128906
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 365,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 245,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7369,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.7641,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "garden",
+          "width": "207.094px",
+          "height": "275.828px",
+          "aspect": "488 / 650",
+          "clip": "inset(0.3422% 0.1316% 0.4738%)",
+          "photoTransform": "matrix(1.1011, 0, 0, 1.1011, 0, 0)",
+          "transform": "matrix(0.999939, -0.0110652, 0.0110652, 0.999939, 0, 0.738943)",
+          "rect": {
+            "x": 59.91779708862305,
+            "y": 142.82037353515625,
+            "width": 210.13316345214844,
+            "height": 278.1027526855469,
+            "top": 142.82037353515625,
+            "right": 270.0509605407715,
+            "bottom": 420.9231262207031,
+            "left": 59.91779708862305
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 365,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 245,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7605,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 1.5925,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "garden",
+          "width": "207.094px",
+          "height": "275.828px",
+          "aspect": "488 / 650",
+          "clip": "inset(2.8253% 1.0867% 3.912%)",
+          "photoTransform": "matrix(1.1166, 0, 0, 1.1166, 0, 0)",
+          "transform": "matrix(0.999816, -0.0191643, 0.0191643, 0.999816, 0, 3.29946)",
+          "rect": {
+            "x": 58.81349182128906,
+            "y": 380.55914306640625,
+            "width": 212.34178161621094,
+            "height": 279.74627685546875,
+            "top": 380.55914306640625,
+            "right": 271.1552734375,
+            "bottom": 660.305419921875,
+            "left": 58.81349182128906
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "256",
+          "bytes": 25418,
+          "timeMs": 365,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 245,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7369,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 6.5995,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "interiors": {
+        "enter": {
+          "id": "interiors",
+          "width": "667.922px",
+          "height": "417.5px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0.7525% 0.2894% 1.042%)",
+          "photoTransform": "matrix(1.1037, 0, 0, 1.1037, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.75893)",
+          "rect": {
+            "x": 61.4375,
+            "y": 708.5870361328125,
+            "width": 667.921875,
+            "height": 417.5,
+            "top": 708.5870361328125,
+            "right": 729.359375,
+            "bottom": 1126.0870361328125,
+            "left": 61.4375
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "828",
+          "bytes": 34008,
+          "timeMs": 391.09999999403954,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7566,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 7.421,
+              "rate": 1.08
+            },
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 2.5247,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "interiors",
+          "width": "667.922px",
+          "height": "417.5px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0822, 0, 0, 1.0822, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -3.62766)",
+          "rect": {
+            "x": 61.4375,
+            "y": 375.200439453125,
+            "width": 667.921875,
+            "height": 417.5,
+            "top": 375.200439453125,
+            "right": 729.359375,
+            "bottom": 792.700439453125,
+            "left": 61.4375
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "828",
+          "bytes": 34008,
+          "timeMs": 391.09999999403954,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7894,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 3.3523,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "interiors",
+          "width": "667.922px",
+          "height": "417.5px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0667, 0, 0, 1.0667, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -7.50331)",
+          "rect": {
+            "x": 61.4375,
+            "y": 135.3248291015625,
+            "width": 667.921875,
+            "height": 417.5,
+            "top": 135.3248291015625,
+            "right": 729.359375,
+            "bottom": 552.8248291015625,
+            "left": 61.4375
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "828",
+          "bytes": 34008,
+          "timeMs": 391.09999999403954,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 8130,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 4.1797,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "interiors",
+          "width": "667.922px",
+          "height": "417.5px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0822, 0, 0, 1.0822, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -3.62766)",
+          "rect": {
+            "x": 61.4375,
+            "y": 375.200439453125,
+            "width": 667.921875,
+            "height": 417.5,
+            "top": 375.200439453125,
+            "right": 729.359375,
+            "bottom": 792.700439453125,
+            "left": 61.4375
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "828",
+          "bytes": 34008,
+          "timeMs": 391.09999999403954,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 1024,
+          "scroll": 7894,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 5.0086,
+              "rate": 1.08
+            }
+          ]
+        }
+      }
+    },
+    "1280": {
+      "gathering": {
+        "enter": {
+          "id": "gathering",
+          "width": "1265px",
+          "height": "1118.52px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(9.3595% 3.5998% 12.9593%)",
+          "photoTransform": "matrix(1.1573, 0, 0, 1.1573, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 40.7028)",
+          "rect": {
+            "x": 0,
+            "y": 592.8902587890625,
+            "width": 1265,
+            "height": 1118.515625,
+            "top": 592.8902587890625,
+            "right": 1265,
+            "bottom": 1711.4058837890625,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 413.2000000178814,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1472,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 6725,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 0.7779,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "gathering",
+          "width": "1265px",
+          "height": "1118.52px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(5.6016% 2.1545% 7.7561%)",
+          "photoTransform": "matrix(1.1339, 0, 0, 1.1339, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 24.9888)",
+          "rect": {
+            "x": 0,
+            "y": 321.17626953125,
+            "width": 1265,
+            "height": 1118.515625,
+            "top": 321.17626953125,
+            "right": 1265,
+            "bottom": 1439.69189453125,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 413.2000000178814,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1472,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 6981,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 1.6174,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "gathering",
+          "width": "1265px",
+          "height": "1118.52px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(2.9006% 1.1156% 4.0163%)",
+          "photoTransform": "matrix(1.1171, 0, 0, 1.1171, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 13.6951)",
+          "rect": {
+            "x": 0,
+            "y": 125.88260650634766,
+            "width": 1265,
+            "height": 1118.515625,
+            "top": 125.88260650634766,
+            "right": 1265,
+            "bottom": 1244.3982315063477,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 413.2000000178814,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1472,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 7165,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 2.4406,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "gathering",
+          "width": "1265px",
+          "height": "1118.52px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(5.6016% 2.1545% 7.7561%)",
+          "photoTransform": "matrix(1.1339, 0, 0, 1.1339, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 24.9888)",
+          "rect": {
+            "x": 0,
+            "y": 321.17626953125,
+            "width": 1265,
+            "height": 1118.515625,
+            "top": 321.17626953125,
+            "right": 1265,
+            "bottom": 1439.69189453125,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 413.2000000178814,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1472,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 6981,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 3.2623,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "library": {
+        "enter": {
+          "id": "library",
+          "width": "647.547px",
+          "height": "485.469px",
+          "aspect": "855 / 641",
+          "clip": "inset(8.1742% 3.1439% 11.3181%)",
+          "photoTransform": "matrix(1.1499, 0, 0, 1.1499, 0, 0)",
+          "transform": "matrix(0.99933, -0.0366071, 0.0366071, 0.99933, 0, 15.5151)",
+          "rect": {
+            "x": 506.3937072753906,
+            "y": 556.1847534179688,
+            "width": 664.884521484375,
+            "height": 508.84820556640625,
+            "top": 556.1847534179688,
+            "right": 1171.2782287597656,
+            "bottom": 1065.032958984375,
+            "left": 506.3937072753906
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "828",
+          "bytes": 0,
+          "timeMs": 488.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 7845,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 0.7562,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "library",
+          "width": "647.547px",
+          "height": "485.469px",
+          "aspect": "855 / 641",
+          "clip": "inset(5.8344% 2.244% 8.0785%)",
+          "photoTransform": "matrix(1.1354, 0, 0, 1.1354, 0, 0)",
+          "transform": "matrix(0.99958, -0.0289789, 0.0289789, 0.99958, 0, 11.2687)",
+          "rect": {
+            "x": 508.164306640625,
+            "y": 298.3474426269531,
+            "width": 661.34326171875,
+            "height": 504.0299987792969,
+            "top": 298.3474426269531,
+            "right": 1169.507568359375,
+            "bottom": 802.37744140625,
+            "left": 508.164306640625
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "828",
+          "bytes": 0,
+          "timeMs": 488.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8101,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 1.6032,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "library",
+          "width": "647.547px",
+          "height": "485.469px",
+          "aspect": "855 / 641",
+          "clip": "inset(4.1527% 1.5972% 5.7499%)",
+          "photoTransform": "matrix(1.1249, 0, 0, 1.1249, 0, 0)",
+          "transform": "matrix(0.999724, -0.0234935, 0.0234935, 0.999724, 0, 8.21656)",
+          "rect": {
+            "x": 509.4491882324219,
+            "y": 113.03636932373047,
+            "width": 658.7734375,
+            "height": 500.5478515625,
+            "top": 113.03636932373047,
+            "right": 1168.2226257324219,
+            "bottom": 613.5842208862305,
+            "left": 509.4491882324219
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "828",
+          "bytes": 0,
+          "timeMs": 488.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8285,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 2.4372,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "library",
+          "width": "647.547px",
+          "height": "485.469px",
+          "aspect": "855 / 641",
+          "clip": "inset(5.8344% 2.244% 8.0785%)",
+          "photoTransform": "matrix(1.1354, 0, 0, 1.1354, 0, 0)",
+          "transform": "matrix(0.99958, -0.0289789, 0.0289789, 0.99958, 0, 11.2687)",
+          "rect": {
+            "x": 508.164306640625,
+            "y": 298.3474426269531,
+            "width": 661.34326171875,
+            "height": 504.0299987792969,
+            "top": 298.3474426269531,
+            "right": 1169.507568359375,
+            "bottom": 802.37744140625,
+            "left": 508.164306640625
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "828",
+          "bytes": 0,
+          "timeMs": 488.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 768,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8101,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 3.2642,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "garden": {
+        "enter": {
+          "id": "garden",
+          "width": "348.672px",
+          "height": "464.406px",
+          "aspect": "488 / 650",
+          "clip": "inset(6.9129% 2.6588% 9.5718%)",
+          "photoTransform": "matrix(1.1421, 0, 0, 1.1421, 0, 0)",
+          "transform": "matrix(0.999472, -0.0324958, 0.0324958, 0.999472, 0, 12.6523)",
+          "rect": {
+            "x": 94.93707275390625,
+            "y": 559.0784912109375,
+            "width": 363.5789794921875,
+            "height": 475.4913330078125,
+            "top": 559.0784912109375,
+            "right": 458.51605224609375,
+            "bottom": 1034.56982421875,
+            "left": 94.93707275390625
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 0,
+          "timeMs": 482.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 409,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 7983,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 4.0916,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "garden",
+          "width": "348.672px",
+          "height": "464.406px",
+          "aspect": "488 / 650",
+          "clip": "inset(4.5732% 1.7589% 6.3321%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(0.999691, -0.0248649, 0.0248649, 0.999691, 0, 8.59012)",
+          "rect": {
+            "x": 96.67082214355469,
+            "y": 300.29583740234375,
+            "width": 360.11151123046875,
+            "height": 472.93231201171875,
+            "top": 300.29583740234375,
+            "right": 456.78233337402344,
+            "bottom": 773.2281494140625,
+            "left": 96.67082214355469
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 0,
+          "timeMs": 482.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 409,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8239,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.329,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "garden",
+          "width": "348.672px",
+          "height": "464.406px",
+          "aspect": "488 / 650",
+          "clip": "inset(2.8914% 1.1121% 4.0035%)",
+          "photoTransform": "matrix(1.117, 0, 0, 1.117, 0, 0)",
+          "transform": "matrix(0.999812, -0.0193807, 0.0193807, 0.999812, 0, 5.6704)",
+          "rect": {
+            "x": 97.9231185913086,
+            "y": 114.30401611328125,
+            "width": 357.60687255859375,
+            "height": 471.0765380859375,
+            "top": 114.30401611328125,
+            "right": 455.52999114990234,
+            "bottom": 585.3805541992188,
+            "left": 97.9231185913086
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 0,
+          "timeMs": 482.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 409,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8423,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": []
+        },
+        "reverse": {
+          "id": "garden",
+          "width": "348.672px",
+          "height": "464.406px",
+          "aspect": "488 / 650",
+          "clip": "inset(4.5732% 1.7589% 6.3321%)",
+          "photoTransform": "matrix(1.1275, 0, 0, 1.1275, 0, 0)",
+          "transform": "matrix(0.999691, -0.0248649, 0.0248649, 0.999691, 0, 8.59012)",
+          "rect": {
+            "x": 96.67082214355469,
+            "y": 300.29583740234375,
+            "width": 360.11151123046875,
+            "height": 472.93231201171875,
+            "top": 300.29583740234375,
+            "right": 456.78233337402344,
+            "bottom": 773.2281494140625,
+            "left": 96.67082214355469
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 0,
+          "timeMs": 482.90000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 409,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8239,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 6.2553,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "interiors": {
+        "enter": {
+          "id": "interiors",
+          "width": "1123.83px",
+          "height": "702.469px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0.3963% 0.1524% 0.5487%)",
+          "photoTransform": "matrix(1.1015, 0, 0, 1.1015, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.02451)",
+          "rect": {
+            "x": 102.390625,
+            "y": 554.1807861328125,
+            "width": 1123.828125,
+            "height": 702.46875,
+            "top": 554.1807861328125,
+            "right": 1226.21875,
+            "bottom": 1256.6495361328125,
+            "left": 102.390625
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 497.40000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1280,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8696,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": []
+        },
+        "mid": {
+          "id": "interiors",
+          "width": "1123.83px",
+          "height": "702.469px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0869, 0, 0, 1.0869, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -4.12068)",
+          "rect": {
+            "x": 102.390625,
+            "y": 292.0355224609375,
+            "width": 1123.828125,
+            "height": 702.46875,
+            "top": 292.0355224609375,
+            "right": 1226.21875,
+            "bottom": 994.5042724609375,
+            "left": 102.390625
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 497.40000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1280,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8952,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 0.7443,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "interiors",
+          "width": "1123.83px",
+          "height": "702.469px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0764, 0, 0, 1.0764, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -8.5371)",
+          "rect": {
+            "x": 102.390625,
+            "y": 103.619140625,
+            "width": 1123.828125,
+            "height": 702.46875,
+            "top": 103.619140625,
+            "right": 1226.21875,
+            "bottom": 806.087890625,
+            "left": 102.390625
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 497.40000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1280,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 9136,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 1.5771,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "interiors",
+          "width": "1123.83px",
+          "height": "702.469px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0869, 0, 0, 1.0869, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -4.12068)",
+          "rect": {
+            "x": 102.390625,
+            "y": 292.0355224609375,
+            "width": 1123.828125,
+            "height": 702.46875,
+            "top": 292.0355224609375,
+            "right": 1226.21875,
+            "bottom": 994.5042724609375,
+            "left": 102.390625
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 0,
+          "timeMs": 497.40000000596046,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1280,
+          "credit": "Illustrative photo",
+          "viewHeight": 800,
+          "scroll": 8952,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 2.3988,
+              "rate": 1.08
+            }
+          ]
+        }
+      }
+    },
+    "1440": {
+      "gathering": {
+        "enter": {
+          "id": "gathering",
+          "width": "1425px",
+          "height": "1260px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(9.3595% 3.5998% 12.9594%)",
+          "photoTransform": "matrix(1.1573, 0, 0, 1.1573, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 45.8514)",
+          "rect": {
+            "x": 0,
+            "y": 666.3982543945312,
+            "width": 1425,
+            "height": 1260,
+            "top": 666.3982543945312,
+            "right": 1425,
+            "bottom": 1926.3982543945312,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 226908,
+          "timeMs": 458,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1656,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 7525,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 0.7518,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "gathering",
+          "width": "1425px",
+          "height": "1260px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(5.6016% 2.1545% 7.7561%)",
+          "photoTransform": "matrix(1.1339, 0, 0, 1.1339, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 28.1497)",
+          "rect": {
+            "x": 0,
+            "y": 360.696533203125,
+            "width": 1425,
+            "height": 1260,
+            "top": 360.696533203125,
+            "right": 1425,
+            "bottom": 1620.696533203125,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 226908,
+          "timeMs": 458,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1656,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 7813,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 1.5739,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "gathering",
+          "width": "1425px",
+          "height": "1260px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(2.9006% 1.1156% 4.0163%)",
+          "photoTransform": "matrix(1.1171, 0, 0, 1.1171, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 15.4274)",
+          "rect": {
+            "x": 0,
+            "y": 140.9743194580078,
+            "width": 1425,
+            "height": 1260,
+            "top": 140.9743194580078,
+            "right": 1425,
+            "bottom": 1400.9743194580078,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 226908,
+          "timeMs": 458,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1656,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 8020,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 2.4967,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "gathering",
+          "width": "1425px",
+          "height": "1260px",
+          "aspect": "1425 / 1260",
+          "clip": "inset(5.6016% 2.1545% 7.7561%)",
+          "photoTransform": "matrix(1.1339, 0, 0, 1.1339, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 28.1497)",
+          "rect": {
+            "x": 0,
+            "y": 360.696533203125,
+            "width": 1425,
+            "height": 1260,
+            "top": 360.696533203125,
+            "right": 1425,
+            "bottom": 1620.696533203125,
+            "left": 0
+          },
+          "source": "/images/illustrative/journey/photography/12-kerala-living-room.webp",
+          "candidate": "1920",
+          "bytes": 226908,
+          "timeMs": 458,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1656,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 7813,
+          "overflow": 0,
+          "link": "/experiences",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+              "time": 3.4075,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "library": {
+        "enter": {
+          "id": "library",
+          "width": "729.719px",
+          "height": "547.062px",
+          "aspect": "855 / 641",
+          "clip": "inset(8.2695% 3.1806% 11.4501%)",
+          "photoTransform": "matrix(1.1505, 0, 0, 1.1505, 0, 0)",
+          "transform": "matrix(0.999318, -0.0369193, 0.0369193, 0.999318, 0, 17.6783)",
+          "rect": {
+            "x": 570.243896484375,
+            "y": 624.4882202148438,
+            "width": 749.41845703125,
+            "height": 573.6301879882812,
+            "top": 624.4882202148438,
+            "right": 1319.662353515625,
+            "bottom": 1198.118408203125,
+            "left": 570.243896484375
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "1080",
+          "bytes": 49862,
+          "timeMs": 23,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 864,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 8763,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 1.6907,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "library",
+          "width": "729.719px",
+          "height": "547.062px",
+          "aspect": "855 / 641",
+          "clip": "inset(5.8878% 2.2645% 8.1523%)",
+          "photoTransform": "matrix(1.1357, 0, 0, 1.1357, 0, 0)",
+          "transform": "matrix(0.999575, -0.0291533, 0.0291533, 0.999575, 0, 12.8073)",
+          "rect": {
+            "x": 572.2744750976562,
+            "y": 334.38043212890625,
+            "width": 745.3572387695312,
+            "height": 568.1036987304688,
+            "top": 334.38043212890625,
+            "right": 1317.6317138671875,
+            "bottom": 902.484130859375,
+            "left": 572.2744750976562
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "1080",
+          "bytes": 49862,
+          "timeMs": 23,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 864,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9051,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 2.5089,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "library",
+          "width": "729.719px",
+          "height": "547.062px",
+          "aspect": "855 / 641",
+          "clip": "inset(4.1759% 1.6061% 5.782%)",
+          "photoTransform": "matrix(1.125, 0, 0, 1.125, 0, 0)",
+          "transform": "matrix(0.999722, -0.0235702, 0.0235702, 0.999722, 0, 9.30608)",
+          "rect": {
+            "x": 573.7479248046875,
+            "y": 125.87601470947266,
+            "width": 742.410400390625,
+            "height": 564.110107421875,
+            "top": 125.87601470947266,
+            "right": 1316.1583251953125,
+            "bottom": 689.9861221313477,
+            "left": 573.7479248046875
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "1080",
+          "bytes": 49862,
+          "timeMs": 23,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 864,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9258,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 3.401,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "library",
+          "width": "729.719px",
+          "height": "547.062px",
+          "aspect": "855 / 641",
+          "clip": "inset(5.8878% 2.2645% 8.1523%)",
+          "photoTransform": "matrix(1.1357, 0, 0, 1.1357, 0, 0)",
+          "transform": "matrix(0.999575, -0.0291533, 0.0291533, 0.999575, 0, 12.8073)",
+          "rect": {
+            "x": 572.2744750976562,
+            "y": 334.38043212890625,
+            "width": 745.3572387695312,
+            "height": 568.1036987304688,
+            "top": 334.38043212890625,
+            "right": 1317.6317138671875,
+            "bottom": 902.484130859375,
+            "left": 572.2744750976562
+          },
+          "source": "/images/illustrative/journey/photography/13-reading-room.webp",
+          "candidate": "1080",
+          "bytes": 49862,
+          "timeMs": 23,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 864,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9051,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 4.3233,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "garden": {
+        "enter": {
+          "id": "garden",
+          "width": "392.906px",
+          "height": "523.328px",
+          "aspect": "488 / 650",
+          "clip": "inset(6.9877% 2.6876% 9.6753%)",
+          "photoTransform": "matrix(1.1425, 0, 0, 1.1425, 0, 0)",
+          "transform": "matrix(0.999464, -0.03274, 0.03274, 0.999464, 0, 14.4036)",
+          "rect": {
+            "x": 106.72593688964844,
+            "y": 628.2838134765625,
+            "width": 409.829345703125,
+            "height": 535.911376953125,
+            "top": 628.2838134765625,
+            "right": 516.5552825927734,
+            "bottom": 1164.1951904296875,
+            "left": 106.72593688964844
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 135198,
+          "timeMs": 161.80000001192093,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 8918,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.151,
+              "rate": 1.08
+            }
+          ]
+        },
+        "mid": {
+          "id": "garden",
+          "width": "392.906px",
+          "height": "523.328px",
+          "aspect": "488 / 650",
+          "clip": "inset(4.6059% 1.7715% 6.3774%)",
+          "photoTransform": "matrix(1.1277, 0, 0, 1.1277, 0, 0)",
+          "transform": "matrix(0.999688, -0.0249731, 0.0249731, 0.999688, 0, 9.74385)",
+          "rect": {
+            "x": 108.71421813964844,
+            "y": 337.0912780761719,
+            "width": 405.852783203125,
+            "height": 532.9769287109375,
+            "top": 337.0912780761719,
+            "right": 514.5670013427734,
+            "bottom": 870.0682067871094,
+            "left": 108.71421813964844
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 135198,
+          "timeMs": 161.80000001192093,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9206,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 5.9826,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "garden",
+          "width": "392.906px",
+          "height": "523.328px",
+          "aspect": "488 / 650",
+          "clip": "inset(2.894% 1.1131% 4.0071%)",
+          "photoTransform": "matrix(1.117, 0, 0, 1.117, 0, 0)",
+          "transform": "matrix(0.999812, -0.0193894, 0.0193894, 0.999812, 0, 6.39455)",
+          "rect": {
+            "x": 110.15092468261719,
+            "y": 127.80648803710938,
+            "width": 402.97943115234375,
+            "height": 530.847900390625,
+            "top": 127.80648803710938,
+            "right": 513.1303558349609,
+            "bottom": 658.6543884277344,
+            "left": 110.15092468261719
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 135198,
+          "timeMs": 161.80000001192093,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9413,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": []
+        },
+        "reverse": {
+          "id": "garden",
+          "width": "392.906px",
+          "height": "523.328px",
+          "aspect": "488 / 650",
+          "clip": "inset(4.6059% 1.7715% 6.3774%)",
+          "photoTransform": "matrix(1.1277, 0, 0, 1.1277, 0, 0)",
+          "transform": "matrix(0.999688, -0.0249731, 0.0249731, 0.999688, 0, 9.74385)",
+          "rect": {
+            "x": 108.71421813964844,
+            "y": 337.0912780761719,
+            "width": 405.852783203125,
+            "height": 532.9769287109375,
+            "top": 337.0912780761719,
+            "right": 514.5670013427734,
+            "bottom": 870.0682067871094,
+            "left": 108.71421813964844
+          },
+          "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+          "candidate": "640",
+          "bytes": 135198,
+          "timeMs": 161.80000001192093,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 460,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9206,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-garden.webm",
+              "time": 6.9386,
+              "rate": 1.08
+            }
+          ]
+        }
+      },
+      "interiors": {
+        "enter": {
+          "id": "interiors",
+          "width": "1266.3px",
+          "height": "791.516px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0.6032% 0.232% 0.8352%)",
+          "photoTransform": "matrix(1.1028, 0, 0, 1.1028, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.89299)",
+          "rect": {
+            "x": 115.1875,
+            "y": 623.1741943359375,
+            "width": 1266.296875,
+            "height": 791.515625,
+            "top": 623.1741943359375,
+            "right": 1381.484375,
+            "bottom": 1414.6898193359375,
+            "left": 115.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 106838,
+          "timeMs": 5,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1440,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9690,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": []
+        },
+        "mid": {
+          "id": "interiors",
+          "width": "1266.3px",
+          "height": "791.516px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0879, 0, 0, 1.0879, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -4.15467)",
+          "rect": {
+            "x": 115.1875,
+            "y": 328.1265869140625,
+            "width": 1266.296875,
+            "height": 791.515625,
+            "top": 328.1265869140625,
+            "right": 1381.484375,
+            "bottom": 1119.6422119140625,
+            "left": 115.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 106838,
+          "timeMs": 5,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1440,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9978,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 0.7727,
+              "rate": 1.08
+            }
+          ]
+        },
+        "open": {
+          "id": "interiors",
+          "width": "1266.3px",
+          "height": "791.516px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0773, 0, 0, 1.0773, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -9.22036)",
+          "rect": {
+            "x": 115.1875,
+            "y": 116.0609130859375,
+            "width": 1266.296875,
+            "height": 791.515625,
+            "top": 116.0609130859375,
+            "right": 1381.484375,
+            "bottom": 907.5765380859375,
+            "left": 115.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 106838,
+          "timeMs": 5,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1440,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 10185,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 1.6969,
+              "rate": 1.08
+            }
+          ]
+        },
+        "reverse": {
+          "id": "interiors",
+          "width": "1266.3px",
+          "height": "791.516px",
+          "aspect": "1667 / 1042",
+          "clip": "inset(0%)",
+          "photoTransform": "matrix(1.0879, 0, 0, 1.0879, 0, 0)",
+          "transform": "matrix(1, 0, 0, 1, 0, -4.15467)",
+          "rect": {
+            "x": 115.1875,
+            "y": 328.1265869140625,
+            "width": 1266.296875,
+            "height": 791.515625,
+            "top": 328.1265869140625,
+            "right": 1381.484375,
+            "bottom": 1119.6422119140625,
+            "left": 115.1875
+          },
+          "source": "/images/illustrative/journey/photography/15-shared-interiors.webp",
+          "candidate": "1920",
+          "bytes": 106838,
+          "timeMs": 5,
+          "fit": "cover",
+          "provenance": "illustrative",
+          "loading": "lazy",
+          "nativeWidth": 1440,
+          "credit": "Illustrative photo",
+          "viewHeight": 900,
+          "scroll": 9978,
+          "overflow": 0,
+          "link": "/amenities",
+          "video": [
+            {
+              "src": "/images/illustrative/journey/kanikonna-timber-edge.webm",
+              "time": 2.6242,
+              "rate": 1.08
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reduced": {
+    "id": "garden",
+    "width": "107.844px",
+    "height": "143.641px",
+    "aspect": "488 / 650",
+    "clip": "none",
+    "photoTransform": "none",
+    "transform": "none",
+    "rect": {
+      "x": 31.1875,
+      "y": 350.140625,
+      "width": 107.84375,
+      "height": 143.640625,
+      "top": 350.140625,
+      "right": 139.03125,
+      "bottom": 493.78125,
+      "left": 31.1875
+    },
+    "source": "/images/illustrative/journey/photography/14-pariyaram-garden.webp",
+    "candidate": "256",
+    "bytes": 0,
+    "timeMs": 242.7000000178814,
+    "fit": "cover",
+    "provenance": "illustrative",
+    "loading": "lazy",
+    "nativeWidth": 124,
+    "credit": "Illustrative photo",
+    "viewHeight": 844,
+    "scroll": 6012,
+    "overflow": 0,
+    "link": "/amenities",
+    "video": []
+  },
+  "errors": [],
+  "failed": []
+}

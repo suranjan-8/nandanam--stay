@@ -1,0 +1,1957 @@
+[
+  {
+    "route": "/",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 8633,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 8125,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 6612,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [
+          "Verandah",
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 5860,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [
+          "Verandah",
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 7181,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [
+          "Living Area",
+          "Dining",
+          "Verandah",
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 7982,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [
+          "Living Area",
+          "Dining",
+          "Verandah",
+          "Bedroom 03",
+          "Bedroom 04",
+          "Bedroom 05",
+          "Kitchen",
+          "Library",
+          "Balcony"
+        ],
+        "out": [],
+        "height": 8073,
+        "main": true,
+        "h1": "Space to simply be.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/experiences",
+      "/explore",
+      "/gallery",
+      "/information",
+      "/contact",
+      "/booking",
+      "#property-story",
+      "https://www.keralatourism.org/malabar/destination_detailed_view/kollengode/54",
+      "https://www.openstreetmap.org/?mlat=10.6139&mlon=76.6908#map=16/10.6139/76.6908",
+      "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/",
+      "https://opendatacommons.org/licenses/odbl/1-0/",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "https://www.openstreetmap.org/copyright",
+      "https://commons.wikimedia.org/wiki/File:Kollengode_1.jpg",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Palakkad_Tipu_Fort.jpg",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Dhoni_forest.jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://commons.wikimedia.org/wiki/File:Kalpathy_02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Malampuzha_reservoir_lake_and_Western_Ghats_hills_Kerala.jpg",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/amenities",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "hero-title",
+      "hero-details",
+      "property-story",
+      "property-story-title",
+      "property-story-imagery",
+      "accommodation",
+      "accommodation-opening",
+      "accommodation-opening-compact",
+      "accommodation-title",
+      "accommodation-tab-rooms",
+      "accommodation-tab-residence",
+      "accommodation-panel-rooms",
+      "accommodation-panel-residence",
+      "accommodation-imagery",
+      "spatial-explorer",
+      "spatial-explorer-title",
+      "explorer-diagram-roof",
+      "explorer-diagram-yard",
+      "explorer-diagram-stone",
+      "spatial-trackball-help",
+      "explorer-details-title",
+      "a-day-at-nandanam",
+      "day-at-nandanam-title",
+      "stay-amenities",
+      "living-gallery",
+      "living-gallery-title",
+      "explore-palakkad",
+      "local-atlas-title",
+      "atlas-outline-_R_1l7clrknelb_",
+      "your-stay",
+      "your-stay-title",
+      "stay-demo-capacity",
+      "_R_"
+    ],
+    "assets": [],
+    "events": [
+      [
+        "warning",
+        "[.WebGL-0x71dc045c9e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "http://localhost:3000/"
+      ],
+      [
+        "warning",
+        "[.WebGL-0x71dc045c9e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "http://localhost:3000/"
+      ],
+      [
+        "warning",
+        [
+          "Image with src \"/images/property/spatial-explorer/exterior.webp\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"
+        ]
+      ]
+    ]
+  },
+  {
+    "route": "/residence",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 3426,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2935,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2635,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2264,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2285,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 3165,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 3203,
+        "main": true,
+        "h1": "A place to belong.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "#residence-spaces",
+      "/#stay-amenities",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "residence-title",
+      "residence-character-title",
+      "residence-spaces",
+      "residence-spaces-title",
+      "spatial-explorer",
+      "spatial-explorer-title",
+      "explorer-diagram-roof",
+      "explorer-diagram-yard",
+      "explorer-diagram-stone",
+      "spatial-trackball-help",
+      "residence-explorer-details",
+      "explorer-details-title",
+      "residence-outdoor-title",
+      "residence-invitation-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": [
+      [
+        "warning",
+        "[.WebGL-0x71dc00d5b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "http://localhost:3000/residence"
+      ]
+    ]
+  },
+  {
+    "route": "/rooms",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2711,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2163,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1943,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1619,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1663,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2299,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2369,
+        "main": true,
+        "h1": "Stay your way.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "#room-index",
+      "#entire-residence",
+      "/rooms/room-01",
+      "/booking?mode=rooms",
+      "/booking?mode=residence",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "rooms-title",
+      "room-index",
+      "room-index-title",
+      "entire-residence",
+      "entire-residence-title",
+      "choose-stay-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/rooms/room-01",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2732,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2251,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2078,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1810,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1796,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2325,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2419,
+        "main": true,
+        "h1": "Room 01",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/rooms#room-index",
+      "/rooms/room-05",
+      "/rooms/room-02",
+      "#room-tour",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "room-title",
+      "room-01-photo-mask",
+      "room-01-photo-mask-small",
+      "room-information-title",
+      "room-amenities-title",
+      "book-this-room",
+      "room-booking-title",
+      "room-guest-note",
+      "room-tour",
+      "room-tour-title",
+      "other-rooms-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/rooms/room-02",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2732,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2251,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2078,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1811,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1796,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2325,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2419,
+        "main": true,
+        "h1": "Room 02",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/rooms#room-index",
+      "/rooms/room-01",
+      "/rooms/room-03",
+      "#room-tour",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "room-title",
+      "room-02-photo-mask",
+      "room-02-photo-mask-small",
+      "room-information-title",
+      "room-amenities-title",
+      "book-this-room",
+      "room-booking-title",
+      "room-guest-note",
+      "room-tour",
+      "room-tour-title",
+      "other-rooms-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/rooms/room-03",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2732,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2251,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2078,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1810,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1796,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2325,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2419,
+        "main": true,
+        "h1": "Room 03",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/rooms#room-index",
+      "/rooms/room-02",
+      "/rooms/room-04",
+      "#room-tour",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "room-title",
+      "room-03-photo-mask",
+      "room-03-photo-mask-small",
+      "room-information-title",
+      "room-amenities-title",
+      "book-this-room",
+      "room-booking-title",
+      "room-guest-note",
+      "room-tour",
+      "room-tour-title",
+      "other-rooms-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/rooms/room-04",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2732,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2251,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2078,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1811,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1796,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2325,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2419,
+        "main": true,
+        "h1": "Room 04",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/rooms#room-index",
+      "/rooms/room-03",
+      "/rooms/room-05",
+      "#room-tour",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "room-title",
+      "room-04-photo-mask",
+      "room-04-photo-mask-small",
+      "room-information-title",
+      "room-amenities-title",
+      "book-this-room",
+      "room-booking-title",
+      "room-guest-note",
+      "room-tour",
+      "room-tour-title",
+      "other-rooms-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/rooms/room-05",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2732,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2251,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2078,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1810,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1796,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2325,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2419,
+        "main": true,
+        "h1": "Room 05",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/rooms#room-index",
+      "/rooms/room-04",
+      "/rooms/room-01",
+      "#room-tour",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "room-title",
+      "room-05-photo-mask",
+      "room-05-photo-mask-small",
+      "room-information-title",
+      "room-amenities-title",
+      "book-this-room",
+      "room-booking-title",
+      "room-guest-note",
+      "room-tour",
+      "room-tour-title",
+      "other-rooms-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": [
+      [
+        "warning",
+        [
+          "Image with src \"/images/illustrative/accommodation/bedroom-5.webp\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"
+        ]
+      ]
+    ]
+  },
+  {
+    "route": "/amenities",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2628,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2175,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1964,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1948,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1656,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2471,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2409,
+        "main": true,
+        "h1": "Everything you need. Nothing unnecessary.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "#amenity-directory",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "amenities-title",
+      "amenities-hero-curve",
+      "amenity-library-provenance",
+      "amenity-kitchen-provenance",
+      "amenity-garden-provenance",
+      "amenity-information",
+      "amenity-directory",
+      "amenity-directory-title",
+      "amenity-guest-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/experiences",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2724,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2311,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2069,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1715,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1854,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2900,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 3005,
+        "main": true,
+        "h1": "More than a stay.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "experiences-title",
+      "experiences-trail-clearance",
+      "experience-photo-morning",
+      "experience-morning-title",
+      "experience-photo-flavours",
+      "experience-flavours-title",
+      "experience-photo-craft",
+      "experience-craft-title",
+      "experience-photo-palakkad",
+      "experience-palakkad-title",
+      "experience-photo-evening",
+      "experience-evening-title",
+      "experience-invitation-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/explore",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 5557,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 4811,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 4336,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 3876,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 4387,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 747,
+        "overflow": 357,
+        "clips": [
+          "Palakkad"
+        ],
+        "out": [
+          [
+            "DIV",
+            "",
+            "explore-palakkad-module__JO2DMa__container explore-palakkad-module__JO2DMa__heroCopy",
+            39,
+            669
+          ],
+          [
+            "P",
+            "",
+            "explore-palakkad-module__JO2DMa__label",
+            39,
+            669
+          ],
+          [
+            "H1",
+            "explore-title",
+            "explore-palakkad-module__JO2DMa__heroTitle",
+            39,
+            669
+          ],
+          [
+            "SPAN",
+            "",
+            "curtain-text-module__smP3Fq__source",
+            39,
+            669
+          ],
+          [
+            "DIV",
+            "",
+            "explore-palakkad-module__JO2DMa__featureShade",
+            0,
+            430
+          ],
+          [
+            "BUTTON",
+            "",
+            "",
+            360,
+            452
+          ],
+          [
+            "SMALL",
+            "",
+            "",
+            367,
+            445
+          ],
+          [
+            "BUTTON",
+            "",
+            "",
+            462,
+            590
+          ],
+          [
+            "SPAN",
+            "",
+            "explore-palakkad-module__JO2DMa__indexDot",
+            469,
+            479
+          ],
+          [
+            "SMALL",
+            "",
+            "",
+            469,
+            583
+          ],
+          [
+            "DIV",
+            "",
+            "explore-palakkad-module__JO2DMa__expeditionTrack",
+            0,
+            3351
+          ],
+          [
+            "BUTTON",
+            "",
+            "explore-palakkad-module__JO2DMa__expeditionPanel",
+            39,
+            684
+          ],
+          [
+            "SPAN",
+            "",
+            "explore-palakkad-module__JO2DMa__expeditionImage",
+            14,
+            709
+          ],
+          [
+            "IMG",
+            "",
+            "",
+            14,
+            709
+          ],
+          [
+            "BUTTON",
+            "",
+            "explore-palakkad-module__JO2DMa__expeditionPanel",
+            696,
+            1341
+          ]
+        ],
+        "height": 4968,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 4479,
+        "main": true,
+        "h1": "Palakkad",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/information",
+      "/contact",
+      "/booking",
+      "#landscapes",
+      "https://www.google.com/maps/dir/?api=1&destination=10.7637251,76.6566885",
+      "https://www.keralatourism.org/kerala-article/2020/palakkad-fort/1024/",
+      "https://www.openstreetmap.org/?mlat=10.7637251&mlon=76.6566885#map=16/10.7637251/76.6566885",
+      "#explore-credits",
+      "https://www.keralatourism.org/faq/20-things-to-know-before-you-visit-kerala",
+      "https://palakkad.nic.in/en/how-to-reach/",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/trek-dhoni/17",
+      "https://www.keralatourism.org/districts/palakkad/",
+      "https://commons.wikimedia.org/wiki/File:Palakkad_Tipu_Fort.jpg",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Dhoni_forest.jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://commons.wikimedia.org/wiki/File:Kalpathy_02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Malampuzha_reservoir_lake_and_Western_Ghats_hills_Kerala.jpg",
+      "https://commons.wikimedia.org/wiki/File:Kollengode_1.jpg",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/",
+      "https://opendatacommons.org/licenses/odbl/1-0/",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "https://www.openstreetmap.org/copyright",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "explore-title",
+      "landscapes",
+      "landscapes-title",
+      "district-atlas",
+      "district-atlas-title",
+      "atlas-outline-_R_1l4l9bn5rknelb_",
+      "district-map-title",
+      "expedition-title",
+      "archive-title",
+      "itinerary",
+      "itinerary-title",
+      "essentials-title",
+      "explore-credits",
+      "return-to-nandanam-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/gallery",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2275,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1831,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1653,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1403,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1409,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2328,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 2377,
+        "main": true,
+        "h1": "A Visual Journey",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/gallery",
+      "/information",
+      "/contact",
+      "/booking",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "gallery-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": [
+      [
+        "warning",
+        [
+          "Image with src \"/images/property/spatial-explorer/exterior.webp\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"
+        ]
+      ]
+    ]
+  },
+  {
+    "route": "/information",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1512,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1226,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1126,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1039,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1134,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1226,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1351,
+        "main": true,
+        "h1": "Good to Know.",
+        "footer": "Footer navigation"
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/gallery",
+      "/information",
+      "/contact",
+      "/booking",
+      "#arrival-departure",
+      "#booking-payments",
+      "#cancellation",
+      "#house-guidelines",
+      "#frequently-asked-questions",
+      "#privacy-terms",
+      "#top",
+      "/#property-story",
+      "/#accommodation",
+      "/#living-gallery",
+      "/information#policies",
+      "/information#location",
+      "/information#privacy"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "handbook-title",
+      "handbook-search",
+      "arrival-departure",
+      "handbook-chapter",
+      "check-in",
+      "_R_3bepbn5rknelb_",
+      "early-arrival",
+      "_R_5bepbn5rknelb_",
+      "late-departure",
+      "_R_7bepbn5rknelb_",
+      "arrival-instructions",
+      "_R_9bepbn5rknelb_",
+      "handbook-timber-edge",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/contact",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1173,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1173,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1084,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1050,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1511,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1599,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1653,
+        "main": true,
+        "h1": "Our door is always open.",
+        "footer": null
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/residence",
+      "/rooms",
+      "/amenities",
+      "/experiences",
+      "/explore",
+      "/gallery",
+      "/information",
+      "/contact",
+      "/booking",
+      "#contact-details",
+      "/information#location",
+      "/information#privacy",
+      "#top"
+    ],
+    "ids": [
+      "top",
+      "stay-navigation",
+      "main",
+      "contact-title",
+      "contact-details",
+      "reach-title",
+      "enquiry-title",
+      "enquiry-purpose",
+      "enquiry-name",
+      "enquiry-email",
+      "enquiry-message",
+      "finding-title",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  },
+  {
+    "route": "/booking",
+    "viewports": [
+      {
+        "viewport": 1920,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1080,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 1440,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 900,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 1280,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 800,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 1024,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 768,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 768,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 1024,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 390,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 844,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      },
+      {
+        "viewport": 360,
+        "overflow": 0,
+        "clips": [],
+        "out": [],
+        "height": 800,
+        "main": true,
+        "h1": "Booking foundation",
+        "footer": null
+      }
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/booking",
+      "/admin",
+      "/admin/login"
+    ],
+    "ids": [
+      "main",
+      "_R_"
+    ],
+    "assets": [],
+    "events": []
+  }
+]

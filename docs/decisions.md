@@ -1,0 +1,11 @@
+# Approved project decisions
+- The Living Residence: architectural editorial, slow living, living archive.
+- Five bedrooms (3 ground, 2 first); owner verification outstanding.
+- Individual rooms and entire residence; shared inventory.
+- Fully flexible pricing and payment; hybrid approval; fixed policies (content unconfirmed).
+- Occupancy and facility access deferred. No actual customer data.
+- Public, booking, admin experiences share typed client services; no backend/auth/payment integrations.
+- Phase 04 only: placeholders, tokens, UI primitives, contracts and a minimal inventory/quote simulation. Full flexible pricing, booking lifecycle and dashboard are future frontend phases.
+- Dependencies intentionally limited; Lenis, forms libraries, Zustand and advanced creative libraries deferred until needed.
+- Demo services are in memory; no cross-tab/device sync. No real security or authoritative pricing.
+- Planned public routes: residence, rooms/[slug], rooms/entire-residence, amenities, experiences, explore, gallery, policies, contact. Planned admin routes: bookings, availability, rooms, guests, pricing, payments, gallery, enquiries, analytics, property, settings. Not implemented yet.

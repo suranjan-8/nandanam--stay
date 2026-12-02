@@ -1,0 +1,152 @@
+{
+  "w": 1280,
+  "h": 800,
+  "dimensions": {
+    "width": 1265,
+    "height": 6117,
+    "overflow": 0,
+    "order": [
+      "property-story",
+      "accommodation",
+      "spatial-explorer",
+      "a-day-at-nandanam",
+      "living-gallery",
+      "explore-palakkad",
+      "your-stay"
+    ],
+    "audit": {
+      "lcp": 17268,
+      "cls": 0,
+      "long": 39,
+      "frames": 0
+    }
+  },
+  "start": {
+    "lcp": 3528,
+    "cls": 0,
+    "long": 13,
+    "frames": 0,
+    "fcp": 3528,
+    "initialImageBytes": 900208
+  },
+  "initialJs": 248460,
+  "performance": {
+    "LayoutCount": 106,
+    "ScriptDuration": 2.163588,
+    "TaskDuration": 10.455558,
+    "JSHeapUsedSize": 16764800
+  },
+  "readings": [
+    {
+      "s": "#hero-title",
+      "box": [
+        800,
+        1265
+      ],
+      "title": "Space to simply be.",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#property-story",
+      "box": [
+        831,
+        1265
+      ],
+      "title": "More than a stay. A way of being.",
+      "masked": true,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#accommodation",
+      "box": [
+        721,
+        1265
+      ],
+      "title": "Spaces to call your own.",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#spatial-explorer",
+      "box": [
+        757,
+        1265
+      ],
+      "title": "Beyond the walls.",
+      "masked": true,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#a-day-at-nandanam",
+      "box": [
+        756,
+        1265
+      ],
+      "title": "A Day at Nandanam.",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#living-gallery",
+      "box": [
+        740,
+        1265
+      ],
+      "title": "The Living Gallery.",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#explore-palakkad",
+      "box": [
+        764,
+        1265
+      ],
+      "title": "A little further.",
+      "masked": true,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "#your-stay",
+      "box": [
+        473,
+        1265
+      ],
+      "title": "Make Yourself at Home.",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    },
+    {
+      "s": "footer",
+      "box": [
+        276,
+        1265
+      ],
+      "title": "DISCOVER",
+      "masked": false,
+      "overflow": [],
+      "imageFailures": [],
+      "horizontal": false
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "failures": []
+}

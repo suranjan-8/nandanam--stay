@@ -1,0 +1,18 @@
+{
+  "ambient": {
+    "mode": "stationary",
+    "frames": 217,
+    "median": 7,
+    "p95": 7.2,
+    "longTasks": 0
+  },
+  "passage": {
+    "mode": "passage",
+    "frames": 194,
+    "median": 7,
+    "p95": 7.2,
+    "longTasks": 0
+  },
+  "fallback": true,
+  "chrome": "Chrome/158.0.8127.37"
+}

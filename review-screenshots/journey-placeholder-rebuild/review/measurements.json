@@ -1,0 +1,208 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "intro": {
+    "screen": 1425,
+    "over": 0,
+    "horizontal": true,
+    "start": 1998,
+    "distance": 2993,
+    "progress": "00",
+    "x": 0,
+    "pin": 1998
+  },
+  "frames": [
+    {
+      "id": "opening",
+      "ratio": "1425 / 1283",
+      "w": 1057,
+      "h": 952
+    },
+    {
+      "id": "approachWide",
+      "ratio": "1425 / 1069",
+      "w": 1425,
+      "h": 1069
+    },
+    {
+      "id": "approachDetail",
+      "ratio": "562 / 281",
+      "w": 570,
+      "h": 307
+    },
+    {
+      "id": "canopy",
+      "ratio": "720 / 720",
+      "w": 720,
+      "h": 720
+    },
+    {
+      "id": "verandah",
+      "ratio": "799 / 1220",
+      "w": 613,
+      "h": 936
+    },
+    {
+      "id": "locationCanopy",
+      "ratio": "720 / 720",
+      "w": 720,
+      "h": 720
+    },
+    {
+      "id": "sharedSprig",
+      "ratio": "720 / 720",
+      "w": 720,
+      "h": 720
+    },
+    {
+      "id": "locationWide",
+      "ratio": "1425 / 1247",
+      "w": 1425,
+      "h": 1247
+    },
+    {
+      "id": "cloudFar",
+      "ratio": "696 / 432",
+      "w": 656,
+      "h": 407
+    },
+    {
+      "id": "cloudMiddle",
+      "ratio": "829 / 432",
+      "w": 770,
+      "h": 401
+    },
+    {
+      "id": "cloudNear",
+      "ratio": "966 / 540",
+      "w": 898,
+      "h": 502
+    },
+    {
+      "id": "roomsSprig",
+      "ratio": "720 / 720",
+      "w": 720,
+      "h": 720
+    },
+    {
+      "id": "groundRoom",
+      "ratio": "587 / 783",
+      "w": 459,
+      "h": 612
+    },
+    {
+      "id": "firstRoom",
+      "ratio": "587 / 783",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "id": "residence",
+      "ratio": "587 / 783",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "id": "gathering",
+      "ratio": "1425 / 1260",
+      "w": 1425,
+      "h": 1260
+    },
+    {
+      "id": "gardenSprig",
+      "ratio": "570 / 570",
+      "w": 570,
+      "h": 570
+    },
+    {
+      "id": "garden",
+      "ratio": "488 / 650",
+      "w": 420,
+      "h": 543
+    },
+    {
+      "id": "library",
+      "ratio": "855 / 641",
+      "w": 757,
+      "h": 585
+    },
+    {
+      "id": "interiors",
+      "ratio": "1667 / 1042",
+      "w": 1266,
+      "h": 792
+    },
+    {
+      "id": "architectureLeft",
+      "ratio": "984 / 984",
+      "w": 994,
+      "h": 994
+    },
+    {
+      "id": "architectureRight",
+      "ratio": "957 / 957",
+      "w": 965,
+      "h": 965
+    },
+    {
+      "id": "architecture",
+      "ratio": "1069 / 1171",
+      "w": 896,
+      "h": 981
+    },
+    {
+      "id": "invitation",
+      "ratio": "1425 / 2186",
+      "w": 1425,
+      "h": 2186
+    }
+  ],
+  "trackPositions": [
+    -897.197,
+    -1496.63,
+    -2124.84,
+    -2992.61,
+    -1497.96
+  ],
+  "viewport": [
+    {
+      "w": 1920,
+      "h": 940,
+      "horizontal": true,
+      "over": 0
+    },
+    {
+      "w": 1280,
+      "h": 720,
+      "horizontal": true,
+      "over": 0
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "horizontal": true,
+      "over": 0
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "horizontal": false,
+      "over": 0
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "horizontal": false,
+      "over": 0
+    },
+    {
+      "w": 360,
+      "h": 780,
+      "horizontal": false,
+      "over": 0
+    }
+  ],
+  "reducedMotion": true,
+  "errors": [],
+  "failed": [],
+  "photographicRequests": []
+}

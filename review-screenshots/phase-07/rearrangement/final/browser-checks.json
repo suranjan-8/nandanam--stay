@@ -1,0 +1,104 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "layouts": [
+    {
+      "width": 1895,
+      "height": 915,
+      "overflow": 0,
+      "pinned": true,
+      "wind": [
+        [
+          758,
+          569
+        ],
+        [
+          294,
+          294
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "pinned": true,
+      "wind": [
+        [
+          576,
+          432
+        ],
+        [
+          223,
+          223
+        ]
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "overflow": 0,
+      "pinned": true,
+      "wind": [
+        [
+          512,
+          384
+        ],
+        [
+          198,
+          198
+        ]
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "pinned": false,
+      "wind": [
+        [
+          307,
+          230
+        ],
+        [
+          158,
+          158
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "pinned": false,
+      "wind": [
+        [
+          234,
+          176
+        ],
+        [
+          164,
+          164
+        ]
+      ]
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "overflow": 0,
+      "pinned": false,
+      "wind": [
+        [
+          216,
+          162
+        ],
+        [
+          151,
+          151
+        ]
+      ]
+    }
+  ],
+  "reducedMotion": "static fallback, no pinning",
+  "errors": [],
+  "failed": []
+}

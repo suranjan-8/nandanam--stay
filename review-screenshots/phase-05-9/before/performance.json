@@ -1,0 +1,167 @@
+[
+  {
+    "lcp": 964,
+    "cls": 0,
+    "longTasks": 2,
+    "fcp": 964,
+    "images": [
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 405100
+      },
+      {
+        "source": "/images/illustrative/hero/verandah.webp",
+        "bytes": 295720
+      },
+      {
+        "source": "/images/illustrative/hero/garden.webp",
+        "bytes": 427308
+      },
+      {
+        "source": "/images/illustrative/story/courtyard-doorway.webp",
+        "bytes": 75288
+      },
+      {
+        "source": "/images/illustrative/story/verandah-timber.webp",
+        "bytes": 28818
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-2.webp",
+        "bytes": 60362
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-doorway.webp",
+        "bytes": 36648
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-3.webp",
+        "bytes": 55700
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-4.webp",
+        "bytes": 79654
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-5.webp",
+        "bytes": 54214
+      },
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 122894
+      }
+    ],
+    "jsBytes": 242301,
+    "fontBytes": 102416,
+    "heap": 6374966
+  },
+  {
+    "lcp": 1976,
+    "cls": 0,
+    "longTasks": 8,
+    "fcp": 1976,
+    "images": [
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 405100
+      },
+      {
+        "source": "/images/illustrative/hero/verandah.webp",
+        "bytes": 295720
+      },
+      {
+        "source": "/images/illustrative/hero/garden.webp",
+        "bytes": 427308
+      },
+      {
+        "source": "/images/illustrative/story/courtyard-doorway.webp",
+        "bytes": 75288
+      },
+      {
+        "source": "/images/illustrative/story/verandah-timber.webp",
+        "bytes": 28818
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-doorway.webp",
+        "bytes": 36648
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-2.webp",
+        "bytes": 60362
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-3.webp",
+        "bytes": 55700
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-4.webp",
+        "bytes": 79654
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-5.webp",
+        "bytes": 54214
+      },
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 122894
+      }
+    ],
+    "jsBytes": 246931,
+    "fontBytes": 102416,
+    "heap": 9592617
+  },
+  {
+    "lcp": 1988,
+    "cls": 0,
+    "longTasks": 6,
+    "fcp": 1988,
+    "images": [
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 405100
+      },
+      {
+        "source": "/images/illustrative/hero/verandah.webp",
+        "bytes": 295720
+      },
+      {
+        "source": "/images/illustrative/hero/garden.webp",
+        "bytes": 427308
+      },
+      {
+        "source": "/images/illustrative/story/courtyard-doorway.webp",
+        "bytes": 75288
+      },
+      {
+        "source": "/images/illustrative/story/verandah-timber.webp",
+        "bytes": 28818
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-doorway.webp",
+        "bytes": 36648
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-2.webp",
+        "bytes": 60362
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-3.webp",
+        "bytes": 55700
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-4.webp",
+        "bytes": 79654
+      },
+      {
+        "source": "/images/illustrative/accommodation/bedroom-5.webp",
+        "bytes": 54214
+      },
+      {
+        "source": "/images/illustrative/hero/residence.webp",
+        "bytes": 122894
+      }
+    ],
+    "jsBytes": 246931,
+    "fontBytes": 102416,
+    "heap": 13248406
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "desktop": {
+    "travel": 3149,
+    "reverse": true,
+    "alpha": {
+      "clear": 240114,
+      "opaque": 116979,
+      "total": 371712
+    },
+    "independentLayers": true
+  },
+  "layouts": [
+    {
+      "width": 1920,
+      "height": 940,
+      "horizontal": true,
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "horizontal": true,
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "horizontal": true,
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "horizontal": false,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "horizontal": false,
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "horizontal": false,
+      "overflow": 0
+    }
+  ],
+  "reducedMotion": true,
+  "errors": [],
+  "failed": []
+}

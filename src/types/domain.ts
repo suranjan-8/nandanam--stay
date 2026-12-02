@@ -1,0 +1,16 @@
+export type ISODate = string;
+export type Stay = {checkIn:ISODate;checkOut:ISODate};
+export type Accommodation = {mode:"rooms";roomIds:string[]} | {mode:"residence"};
+export type Property = {name:string;location:string;bedrooms:number;verification:"owner-pending"};
+export type Room = {id:string;label:string;floor:"ground"|"first";capacity:number|null;nightlyRatePaise:number};
+export type BookingStatus = "draft"|"pending-approval"|"approved"|"awaiting-payment"|"confirmed"|"rejected"|"expired"|"cancelled"|"checked-in"|"checked-out";
+export type PaymentStatus = "unpaid"|"pending"|"partially-paid"|"fully-paid"|"failed"|"refund-pending"|"partially-refunded"|"refunded";
+export type PaymentRule = {kind:"full"|"at-property"}|{kind:"percentage";percent:number}|{kind:"fixed";amountPaise:number};
+export type PricingRule = {id:string;roomId?:string;start:ISODate;end:ISODate;nightlyRatePaise:number};
+export type BookingQuote = {currency:"INR";lines:{label:string;amountPaise:number}[];totalPaise:number;demo:true};
+export type Reservation = {id:string;stay:Stay;accommodation:Accommodation;status:BookingStatus;paymentStatus:PaymentStatus;demo:true};
+export type DateBlock = {id:string;roomId:string;stay:Stay};
+export type Availability = {availableRoomIds:string[];residenceAvailable:boolean;demo:true};
+export type Facility = {id:string;name:string;access:"unconfirmed"|"shared"|"exclusive"|"request-only";chargePaise:number|null};
+export type MediaAsset = {id:string;src:string;alt:string;illustrative:boolean};
+export type Enquiry = {id:string;sampleMessage:string;status:"new"|"read"|"resolved";demo:true};

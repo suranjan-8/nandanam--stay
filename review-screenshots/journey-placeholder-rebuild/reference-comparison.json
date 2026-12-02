@@ -1,0 +1,47 @@
+[
+  {
+    "local": "01-opening",
+    "scroll": 0,
+    "height": 20695
+  },
+  {
+    "local": "03-concept",
+    "scroll": 6630,
+    "height": 23630
+  },
+  {
+    "local": "05-verandah",
+    "scroll": 7964,
+    "height": 23630
+  },
+  {
+    "local": "06-location",
+    "scroll": 9138,
+    "height": 23630
+  },
+  {
+    "local": "08-accommodation",
+    "scroll": 12134,
+    "height": 23630
+  },
+  {
+    "local": "09-lifestyle",
+    "scroll": 13932,
+    "height": 23630
+  },
+  {
+    "local": "10-amenities",
+    "scroll": 16326,
+    "height": 23630
+  },
+  {
+    "local": "11-architecture",
+    "scroll": 19403,
+    "height": 23630
+  },
+  {
+    "local": "13-invitation",
+    "scroll": 23630,
+    "height": 23630
+  }
+]

@@ -1,0 +1,9 @@
+# Journey accommodation photographs
+
+All three photographs are illustrative images of other Kerala properties. The Ground Floor and First Floor labels refer to options in the Nandanam Stay selector. The original photographs are retained in `originals/`. The website uses 1440 × 1920 portrait WebP crops in `public/images/illustrative/journey/photography/`. The crops preserve the original colour and proportions.
+
+| Slot | Subject and photographer | Original resolution | Usage licence | Original JPEG | Rendered WebP |
+| --- | --- | --- | --- | --- | --- |
+| 09 | A guest bedroom in Vagamon, Kerala, by **Moody Moon**. [Source and credit](https://unsplash.com/photos/a-beautifully-decorated-bedroom-with-a-cozy-bed-_SBVBfBaPyk) · [Original file](https://images.unsplash.com/photo-1744712537790-00d1dc5a3b4a) | 6960 × 4640 | [Unsplash License](https://unsplash.com/license), commercial website use permitted | `originals/09-ground-floor.jpg` | `09-ground-floor.webp` |
+| 10 | A timber-ceiling bedroom in Kilimanoor, Kerala, by **Antony Hyson Seltran**. [Source and credit](https://unsplash.com/photos/a-bedroom-with-a-large-window-AY3PkgAtdAc) · [Original file](https://images.unsplash.com/photo-1662352137320-d1ac1494c8f1) | 4608 × 3456 | [Unsplash License](https://unsplash.com/license), commercial website use permitted | `originals/10-first-floor.jpg` | `10-first-floor.webp` |
+| 11 | *Varanda nalukettu*, a covered verandah of a traditional Kerala house, by **Sankarkeloth**. [Source and credit](https://commons.wikimedia.org/wiki/File:Varanda_nalukettu.jpg) · [Original file](https://upload.wikimedia.org/wikipedia/commons/2/21/Varanda_nalukettu.jpg) | 5616 × 3744 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), commercial use permitted. The portrait crop is distributed under the same licence. | `originals/11-entire-residence.jpg` | `11-entire-residence.webp` |

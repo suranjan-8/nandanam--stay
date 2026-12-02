@@ -1,0 +1,71 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "layouts": [
+    {
+      "viewport": [
+        1895,
+        915
+      ],
+      "widths": [
+        758,
+        294
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "widths": [
+        576,
+        223
+      ]
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "widths": [
+        512,
+        198
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "widths": [
+        307,
+        158
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "widths": [
+        234,
+        164
+      ]
+    },
+    {
+      "viewport": [
+        360,
+        780
+      ],
+      "widths": [
+        216,
+        151
+      ]
+    }
+  ],
+  "ambient": "independent branches and tips",
+  "scroll": "reversible in floral scene and passage",
+  "offscreen": "paused",
+  "reducedMotion": "static",
+  "errors": [],
+  "failures": []
+}

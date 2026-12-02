@@ -1,0 +1,3994 @@
+{
+  "g": {
+    "start": 1998,
+    "travel": 2993,
+    "sections": [
+      {
+        "id": "journey-title",
+        "top": 0,
+        "height": 900
+      },
+      {
+        "id": "approach-title",
+        "top": 900,
+        "height": 1098
+      },
+      {
+        "id": "journey-arrival",
+        "top": 1998,
+        "height": 3893
+      },
+      {
+        "id": "journey-location-title",
+        "top": 5891,
+        "height": 1035
+      },
+      {
+        "id": "journey-rooms-title",
+        "top": 6926,
+        "height": 1220
+      },
+      {
+        "id": "journey-life-title",
+        "top": 8146,
+        "height": 945
+      },
+      {
+        "id": "journey-amenities-title",
+        "top": 9091,
+        "height": 2011
+      },
+      {
+        "id": "journey-architecture-title",
+        "top": 11102,
+        "height": 1691
+      },
+      {
+        "id": "journey-closing-title",
+        "top": 12793,
+        "height": 900
+      },
+      {
+        "id": "journey-invitation-title",
+        "top": 13693,
+        "height": 479
+      }
+    ],
+    "overflow": 0,
+    "pinned": true
+  },
+  "marks": [
+    [
+      "00-opening",
+      [
+        {
+          "id": "canopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 993.59375,
+          "x": -14.25,
+          "y": 1989
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 3898.0625,
+          "y": 1926
+        },
+        {
+          "id": "sharedSprig",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 1028.703125,
+          "y": 2340.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 7869.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 9004.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 12480.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 10935.3505859375
+        }
+      ]
+    ],
+    [
+      "01-arrival",
+      [
+        {
+          "id": "canopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 993.59375,
+          "x": -14.25,
+          "y": 1089
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 3898.0625,
+          "y": 1026
+        },
+        {
+          "id": "sharedSprig",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 1028.703125,
+          "y": 1440.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 6969.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 8104.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 11580.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 10035.3505859375
+        }
+      ]
+    ],
+    [
+      "02-horizontal-entry",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 0.2004,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -14.25,
+          "y": 366
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 3898.0625,
+          "y": 303
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 0.6352,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": 1028.703125,
+          "y": 717.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 6246.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 7381.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 10857.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 9312.3505859375
+        }
+      ]
+    ],
+    [
+      "03-concept",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.1899,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -14.25,
+          "y": -9
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 3898.0625,
+          "y": -72
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 2.064,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": 1028.703125,
+          "y": 342.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 5871.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 7006.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 10482.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 8937.3505859375
+        }
+      ]
+    ],
+    [
+      "04-threshold-shared",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.7094,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -604.2510986328125,
+          "y": -9
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 3308.0615234375,
+          "y": -72
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 3.0792,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": 438.7020263671875,
+          "y": 342.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 5281.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 6416.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 9892.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 8347.3505859375
+        }
+      ]
+    ],
+    [
+      "05-threshold",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -1244.250244140625,
+          "y": -9
+        },
+        {
+          "id": "locationCanopy",
+          "src": "",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 619.1875,
+          "x": 2668.062255859375,
+          "y": -72
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 4.2779,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -201.297119140625,
+          "y": 342.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 4641.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 5776.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 9252.00390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 7707.3505859375
+        }
+      ]
+    ],
+    [
+      "06-palakkad",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -2917.25048828125,
+          "y": -9
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 0.7278,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 995.06201171875,
+          "y": -72
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1874.29736328125,
+          "y": 342.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 2968.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 4103.248046875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 7579.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 6034.3505859375
+        }
+      ]
+    ],
+    [
+      "07-pin-exit",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -169
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.8087,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -232
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": 182.71875
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 2718.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 3853.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 7329.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 5784.3505859375
+        }
+      ]
+    ],
+    [
+      "08-landscape-handoff",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -499
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 2.6083,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -562
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -147.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 2388.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 3523.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 6999.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 5454.3505859375
+        }
+      ]
+    ],
+    [
+      "09-landscape-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -529
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 3.3235,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -592
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -177.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 2358.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 3493.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 6969.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 5424.3505859375
+        }
+      ]
+    ],
+    [
+      "09-landscape-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -799
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -862
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -447.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 2088.888671875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 3223.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 6699.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 5154.3505859375
+        }
+      ]
+    ],
+    [
+      "09-landscape-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -1069
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -1132
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -717.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 1817.696533203125
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 2953.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 6429.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 4884.3505859375
+        }
+      ]
+    ],
+    [
+      "10-accommodation-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -1564
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -1627
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -1212.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 1299.09375
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 2458.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 5934.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 4389.3505859375
+        }
+      ]
+    ],
+    [
+      "10-accommodation-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -1834
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -1897
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -1482.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 1016.2192993164062
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 2188.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 5664.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 4119.3505859375
+        }
+      ]
+    ],
+    [
+      "10-accommodation-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -2104
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -2167
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -1752.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 0.5004,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 733.3453369140625
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 1918.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 5394.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 3849.3505859375
+        }
+      ]
+    ],
+    [
+      "11-lifestyle-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -2784
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -2847
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -2432.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.2782,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": 20.921142578125
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 1238.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 4714.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 3169.3505859375
+        }
+      ]
+    ],
+    [
+      "11-lifestyle-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -3054
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -3117
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -2702.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.9357,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -261.95281982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 968.247802734375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 4444.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 2899.3505859375
+        }
+      ]
+    ],
+    [
+      "11-lifestyle-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -3324
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -3387
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -2972.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -537.1981201171875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 0.3956,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 694.4591064453125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 4174.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 2629.3505859375
+        }
+      ]
+    ],
+    [
+      "12-amenities-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -3729
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -3792
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -3377.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -942.1981201171875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.1081,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": 276.11627197265625
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 3769.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 2224.3505859375
+        }
+      ]
+    ],
+    [
+      "12-amenities-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -3999
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -4062
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -3647.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -1212.1981201171875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 1.7302,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -2.7787857055664062
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 3499.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 1954.3505859375
+        }
+      ]
+    ],
+    [
+      "12-amenities-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -4269
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -4332
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -3917.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -1482.1981201171875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": true,
+          "time": 2.3226,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -281.673828125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 3229.00439453125
+        },
+        {
+          "id": "architectureRight",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 864,
+          "x": 903,
+          "y": 1684.3505859375
+        }
+      ]
+    ],
+    [
+      "13-architecture-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -5740
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -5803
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -5388.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -2953.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -1801.136474609375
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 1727.833251953125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 0.6114,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": 182.1386260986328
+        }
+      ]
+    ],
+    [
+      "13-architecture-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -6010
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -6073
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -5658.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -3223.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -2080.031494140625
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 1442.1676025390625
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 1.2327,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -104.06742858886719
+        }
+      ]
+    ],
+    [
+      "13-architecture-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -6280
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -6343
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -5928.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -3493.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -2353.655517578125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 0,
+          "loading": null,
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": 1156.501953125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 1.8235,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -390.2734680175781
+        }
+      ]
+    ],
+    [
+      "14-closing-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -7431
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -7494
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7079.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -4644.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -3504.655517578125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 0.8276,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -61.28125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -1610.360595703125
+        }
+      ]
+    ],
+    [
+      "14-closing-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -7701
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -7764
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7349.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -4914.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -3774.655517578125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 1.5253,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -346.9468994140625
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -1896.566650390625
+        }
+      ]
+    ],
+    [
+      "14-closing-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -7971
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -8034
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7619.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -5184.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -4044.655517578125
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": true,
+          "time": 2.3621,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -623.329345703125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -2173.16943359375
+        }
+      ]
+    ],
+    [
+      "15-invitation-before",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -8290
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -8353
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7938.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -5503.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -4363.65576171875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 2.4665,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -942.329345703125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -2492.16943359375
+        }
+      ]
+    ],
+    [
+      "15-invitation-across",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -8290
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -8353
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7938.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -5503.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -4363.65576171875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 2.4665,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -942.329345703125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -2492.16943359375
+        }
+      ]
+    ],
+    [
+      "15-invitation-after",
+      [
+        {
+          "id": "canopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8418,
+          "loading": "/images/illustrative/journey/kanikonna-sunlit-canopy.webm",
+          "width": 993.59375,
+          "x": -3007.25,
+          "y": -8290
+        },
+        {
+          "id": "locationCanopy",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 3.3686,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 619.1875,
+          "x": 905.0625,
+          "y": -8353
+        },
+        {
+          "id": "sharedSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "clip": [
+            [
+              "DIV",
+              "journey-module__NOf8aq__stage",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 4.3664,
+          "loading": "/images/illustrative/journey/kanikonna-lower-crossing.webm",
+          "width": 619.1875,
+          "x": -1964.296875,
+          "y": -7938.28125
+        },
+        {
+          "id": "roomsSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__accommodation",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 1.9636,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 561.59375,
+          "x": 934.65625,
+          "y": -5503.1982421875
+        },
+        {
+          "id": "gardenSprig",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-garden.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__amenities",
+              "clip",
+              "none"
+            ]
+          ],
+          "playing": false,
+          "time": 2.3368,
+          "loading": "/images/illustrative/journey/kanikonna-garden.webm",
+          "width": 532.796875,
+          "x": 1034.703125,
+          "y": -4363.65576171875
+        },
+        {
+          "id": "architectureLeft",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 2.4665,
+          "loading": "/images/illustrative/journey/kanikonna-corner-canopy.webm",
+          "width": 835.1875,
+          "x": 732.3125,
+          "y": -942.329345703125
+        },
+        {
+          "id": "architectureRight",
+          "src": "http://localhost:3000/images/illustrative/journey/kanikonna-canopy.webm",
+          "clip": [
+            [
+              "SECTION",
+              "journey-module__NOf8aq__architecture",
+              "visible",
+              "inset(0px 0px -40%)"
+            ]
+          ],
+          "playing": false,
+          "time": 1.8447,
+          "loading": "/images/illustrative/journey/kanikonna-canopy.webm",
+          "width": 864,
+          "x": 903,
+          "y": -2492.16943359375
+        }
+      ]
+    ]
+  ],
+  "errors": [],
+  "http": []
+}
