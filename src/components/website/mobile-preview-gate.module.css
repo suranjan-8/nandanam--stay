@@ -1,0 +1,22 @@
+.gate {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .gate {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: block;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    background: #f8f5ee;
+  }
+
+  .image {
+    object-fit: cover;
+    object-position: center;
+  }
+}
